@@ -20,13 +20,13 @@ export function totals(results){
 }
 export function mountDashboard({db,admin}){
   const el=id=>document.getElementById(id)
-  let stores=[],generation=0,loaded=false
+  let stores=[],generation=0,loaded=false,timer,controller
   const city=el('dashCity'),brand=el('dashBrand'),list=el('dashStores'),period=el('dashPeriod'),start=el('dashStart'),end=el('dashEnd'),out=el('dashCards'),note=el('dashNote'),table=el('dashTable'),run=el('dashRun')
   async function query(path){
     const session=(await db.auth.getSession()).data.session
     if(!admin()||!session)throw Error('Acesso administrativo necessário.')
-    const r=await fetch('/api/maestro'+path,{headers:{Authorization:'Bearer '+session.access_token},cache:'no-store'})
-    if(!r.ok)throw Error('HTTP '+r.status)
+    const r=await fetch('/api/maestro'+path,{headers:{Authorization:'Bearer '+session.access_token},cache:'no-store',signal:controller?.signal})
+    if(!r.ok){const info=await r.json().catch(()=>({}));throw Error('HTTP '+r.status+(info.etapa?' · '+info.etapa:'')+(info.http?' · iFood '+info.http:''))}
     return r.json()
   }
   function preset(){
@@ -36,7 +36,7 @@ export function mountDashboard({db,admin}){
     else if(period.value==='previous'){start.value=iso(new Date(Date.UTC(today.getUTCFullYear(),today.getUTCMonth()-1,1,12)));end.value=iso(new Date(Date.UTC(today.getUTCFullYear(),today.getUTCMonth(),0,12)))}
     else {start.value=iso(new Date(Date.UTC(today.getUTCFullYear(),today.getUTCMonth(),1,12)));end.value=y}
   }
-  function clear(){generation++;run.disabled=false;out.replaceChildren();table.replaceChildren();note.textContent='Filtros alterados. Clique em Atualizar indicadores.'}
+  function clear(){generation++;controller?.abort();clearTimeout(timer);run.disabled=false;out.replaceChildren();table.replaceChildren();note.textContent='Atualizando indicadores…';if(loaded)timer=setTimeout(()=>run.onclick(),350)}
   function choices(){
     list.replaceChildren()
     for(const s of stores.filter(s=>(!city.value||s.unit===city.value)&&(!brand.value||s.brand===brand.value))){
@@ -71,7 +71,7 @@ export function mountDashboard({db,admin}){
   }
   run.onclick=async()=>{
     if(!admin())return
-    const g=++generation;run.disabled=true;out.replaceChildren();table.replaceChildren()
+    clearTimeout(timer);controller?.abort();controller=new AbortController();const g=++generation;run.disabled=true;out.replaceChildren();table.replaceChildren()
     try{
       const ranges=chunks(start.value,end.value),ids=[...list.querySelectorAll('input:checked')].map(x=>x.value),selected=stores.filter(s=>ids.includes(s.id))
       if(!selected.length)throw Error('Selecione pelo menos uma loja.')
