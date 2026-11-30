@@ -340,3 +340,10 @@ Teste adicional em produção: uma consulta de leitura `GET /order/v1.0/orders/{
 - **Restrições:** APIs iFood somente leitura; nenhum token exposto; nenhuma gravação de vendas ou alteração de estoque; Toqan preservado. Divergências da conferência original permanecem abertas.
 - **Estado:** **IMPLEMENTADO — AGUARDANDO VALIDAÇÃO AUTENTICADA**.
 - **Próximo passo:** testar com CSV real e sessão administrativa, conferir os 56 registros e o download; solicitar autorização dos módulos Order e Events por via oficial antes de criar ingestão de produtos e opcionais.
+
+
+### 30/11/2026 — Revisão da estratégia de autorização iFood (somente documentação)
+- **Fonte oficial:** https://developer.ifood.com.br/en-US/docs/getting-started/homologation/categories e https://developer.ifood.com.br/en-US/docs/food/guides/modules/order/homologation .
+- **Constatação:** Order reservado a PDVs operacionais; BI homologado somente para Analytics. Homologação Order/Events exige fluxos reais de gestão dos pedidos, incompatíveis com a diretriz atual de consulta somente leitura sem interferir no iFood/Toqan.
+- **Decisão técnica preventiva:** não criar/reativar homologação PDV, não ativar polling, webhooks, acknowledgments nem comandos de confirmação/cancelamento de pedido. Manter Analytics e Toqan; buscar esclarecimento formal do iFood sobre alternativa legítima de dados por item.
+- **Estado:** RESTRIÇÃO CONFIRMADA NA DOCUMENTAÇÃO — SOLICITAÇÃO AO SUPORTE PENDENTE DE AUTORIZAÇÃO DA ADMINISTRAÇÃO.
