@@ -1,4 +1,4 @@
-const {merchants,indicators,dayAllowed,uuid}=require('../lib/maestro.cjs')
+const {indicators,dayAllowed,uuid}=require('../lib/maestro.cjs')
 const project='https://xbpzjvxocnnqefajsnto.supabase.co'
 const apikey='sb_publishable_PDAhCRKVtK1gZ0SItLyeMA_R-q6D9vt'
 module.exports=async function handler(req,res) {
@@ -17,8 +17,12 @@ module.exports=async function handler(req,res) {
     const [p]=await profile.json()
     if(!p||p.role!=='admin'||p.approved!==true||p.archived_at!==null) return res.status(403).end()
     const {day,id}=req.query
-    if(day===undefined&&id===undefined) return res.json(await merchants())
+    const registry=await fetch(project+'/rest/v1/maestro_merchants?select=id,unit_code,brand&order=unit_code,brand',options)
+    if(!registry.ok) return res.status(503).end()
+    const stores=await registry.json()
+    if(day===undefined&&id===undefined) return res.json(stores.map(s=>({id:s.id,name:s.unit_code+' · '+s.brand})))
     if(typeof id!=='string'||!uuid.test(id)||typeof day!=='string'||!dayAllowed(day)) return res.status(400).end()
+    if(!stores.some(store=>store.id===id)) return res.status(404).end()
     return res.json(await indicators(id,day))
   } catch(e) {
     const known=['autenticacao','lojas','analytics','configuracao','formato_analytics','formato_indicadores','cobertura_analytics','formato_token','cadastro_lojas','formato_lojas','paginacao_lojas','paginacao_analytics']
