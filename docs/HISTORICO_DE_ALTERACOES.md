@@ -327,3 +327,5 @@ Decisão administrativa: contagens físicas segunda e quinta, antes das 09h e an
 ## 30/11/2026 — Maestro Core e conferência iFood
 
 Publicado o Maestro Core na seção Vendas. OAuth de produção e Analytics validados com 56 respostas nas oito operações, de 18 a 24/11/2026. Toqan comparado por loja/data com a versão de teste exportada em 25/11. Foram 44 coincidências e 12 divergências de pedidos concluídos, incluindo uma divergência preliminar. Cancelamentos integrais divergiram em uma loja/data. Volumes e detalhes ficam no relatório privado da administração. O endpoint Merchant de listagem respondeu 403. O cadastro protegido permite a consulta Analytics sem usar essa listagem.
+
+Teste adicional em produção: uma consulta de leitura `GET /order/v1.0/orders/{id}` com um pedido real do pacote devolveu HTTP 403. A credencial atual não demonstrou acesso ao detalhe. Nenhum dado de cliente foi registrado. Não se testou Events em produção. Cinco testes locais passaram, e a rota de produção recusou acesso sem sessão com HTTP 401. O fluxo visual completo com sessão administrativa não foi exercitado nesta execução.
