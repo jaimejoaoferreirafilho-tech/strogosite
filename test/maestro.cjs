@@ -37,3 +37,23 @@ test('rota recusa requisição sem sessão antes de acessar serviços',async()=>
   await handler({method:'GET',headers:{}},res)
   assert.equal(res.code,401)
 })
+test('autorização exige perfil admin aprovado e ativo',async t=>{
+  const handler=require('../api/maestro.js')
+  const id='aaaaaaaa-1111-2222-3333-bbbbbbbbbbbb'
+  let profile={role:'admin',approved:true,archived_at:null}
+  t.mock.method(global,'fetch',async url=>{
+    if(url.endsWith('/auth/v1/user')) return Response.json({id})
+    if(url.includes('/profiles?')) return Response.json([profile])
+    if(url.includes('/maestro_merchants?')) return Response.json([{id,brand:'Casa',unit_code:'JOI'}])
+    throw Error('unexpected')
+  })
+  const req={method:'GET',headers:{authorization:'Bearer test'},query:{}}
+  const res={setHeader(){},status(code){this.code=code;return this},end(){},json(data){this.data=data}}
+  await handler(req,res)
+  assert.equal(res.data[0].name,'JOI · Casa')
+  for (const denied of [{role:'loja',approved:true},{role:'admin',approved:false},{role:'admin',approved:true,archived_at:'2026-11-01'}]){
+    profile={archived_at:null,...denied}
+    await handler(req,res)
+    assert.equal(res.code,403)
+  }
+})
