@@ -329,3 +329,14 @@ Decisão administrativa: contagens físicas segunda e quinta, antes das 09h e an
 Publicado o Maestro Core na seção Vendas. OAuth de produção e Analytics validados com 56 respostas nas oito operações, de 18 a 24/11/2026. Toqan comparado por loja/data com a versão de teste exportada em 25/11. Foram 44 coincidências e 12 divergências de pedidos concluídos, incluindo uma divergência preliminar. Cancelamentos integrais divergiram em uma loja/data. Volumes e detalhes ficam no relatório privado da administração. O endpoint Merchant de listagem respondeu 403. O cadastro protegido permite a consulta Analytics sem usar essa listagem.
 
 Teste adicional em produção: uma consulta de leitura `GET /order/v1.0/orders/{id}` com um pedido real do pacote devolveu HTTP 403. A credencial atual não demonstrou acesso ao detalhe. Nenhum dado de cliente foi registrado. Não se testou Events em produção. Cinco testes locais passaram, e a rota de produção recusou acesso sem sessão com HTTP 401. O fluxo visual completo com sessão administrativa não foi exercitado nesta execução.
+
+
+### 30/11/2026 — Auditoria Maestro Core de sete dias, somente leitura
+- **Solicitação original:** continuar projeto Maestro após conclusão parcial no Work e permitir validação repetível das oito operações sem substituir o Toqan.
+- **Solução:** novos botões de auditoria semanal e exportação na seção Vendas; comparação cruzada por data/merchant, 56 consultas, limite 3 simultâneas, separação entre divergências, controles preliminares/ausentes e erros. Relatório CSV gerado localmente, sem persistência ou estoque.
+- **Arquivos:** `lista-semanal/maestro.mjs`, `lista-semanal/index.html`, `test/maestro.cjs`.
+- **Commits:** `bf8ea148` (módulo), `8c9f630` (tela), `9730552` (teste de regressão).
+- **Verificações comprovadas:** sintaxe JS validada; simulação executada com 56 respostas, resultado 53 concordantes, 1 divergente, 1 pendente preliminar, 1 falha de API; commit de tela `8c9f630` READY na Vercel. Teste de regressão versionado, execução Node em CI não comprovada; acesso autenticado real e download em navegador real ainda não testados.
+- **Restrições:** APIs iFood somente leitura; nenhum token exposto; nenhuma gravação de vendas ou alteração de estoque; Toqan preservado. Divergências da conferência original permanecem abertas.
+- **Estado:** **IMPLEMENTADO — AGUARDANDO VALIDAÇÃO AUTENTICADA**.
+- **Próximo passo:** testar com CSV real e sessão administrativa, conferir os 56 registros e o download; solicitar autorização dos módulos Order e Events por via oficial antes de criar ingestão de produtos e opcionais.
