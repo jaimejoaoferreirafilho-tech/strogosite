@@ -2,7 +2,7 @@ export function compare(control, result, basis) {
   const matches=control.filter(r=>r.data_venda===result.day && r.id_loja===result.id)
   if(matches.length!==1) return matches.length?'Controle duplicado':'Sem controle Toqan'
   const r=matches[0]
-  if(!['OK','SEM_VENDAS'].includes(r.status_coleta)) return 'Coleta pendente: '+r.status_coleta
+  if(!['OK','SEM_VENDAS','VALIDADO'].includes(r.status_coleta)) return 'Coleta pendente: '+r.status_coleta
   if(!/^\d+$/.test(r.total_pedidos)||!Number.isSafeInteger(Number(r.total_pedidos))) return 'Total Toqan inválido'
   const n=Number(r.total_pedidos)
   if(r.status_coleta==='SEM_VENDAS'&&n!==0) return 'Controle inconsistente'
