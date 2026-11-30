@@ -57,3 +57,54 @@ test('autorização exige perfil admin aprovado e ativo',async t=>{
     assert.equal(res.code,403)
   }
 })
+
+
+test('auditoria Maestro de sete dias distingue divergência, pendência e falha sem gravar dados',async()=>{
+  const {readFileSync}=require('node:fs')
+  const {join}=require('node:path')
+  const source=readFileSync(join(__dirname,'../lista-semanal/maestro.mjs'),'utf8')
+    .replaceAll('export function ','function ')
+  const element=()=>({children:[],disabled:false,value:'',textContent:'',files:[],
+    replaceChildren(){this.children=[]},append(v){this.children.push(v)}})
+  const names=['maestroRun','maestroDay','maestroBasis','maestroResult',
+    'maestroAuditWeek','maestroAuditDownload','maestroAuditResult','salesControl']
+  const elements=Object.fromEntries(names.map(name=>[name,element()]))
+  elements.maestroDay.value='2026-11-29'
+  elements.maestroBasis.value='completed'
+  elements.salesControl.files=[{name:'controle.csv'}]
+  const document={getElementById:name=>elements[name],createElement:()=>element()}
+  const ids=Array.from({length:8},(_,i)=>'aaaaaaaa-1111-2222-3333-'+String(i).padStart(12,'0'))
+  const days=Array.from({length:7},(_,i)=>new Date(Date.parse('2026-11-23T12:00:00Z')+
+    86400000*i).toISOString().slice(0,10))
+  const controls=days.flatMap(day=>ids.map((id,i)=>({
+    data_venda:day,id_loja:id,
+    total_pedidos:day==='2026-11-24'&&i===0?'2':'3',
+    status_coleta:day==='2026-11-25'&&i===1?'PRELIMINAR':'OK'
+  })))
+  const fetchMock=async url=>{
+    if(url==='/api/maestro')return {ok:true,json:async()=>ids.map((id,i)=>({
+      id,name:'JOI · '+(i%2?'PRIMO PARMA':'CASA DO ESTROGONOFE')
+    }))}
+    const day=decodeURIComponent(url.match(/day=([^&]+)/)?.[1]||'')
+    const id=decodeURIComponent(url.match(/id=([^&]+)/)?.[1]||'')
+    if(day==='2026-11-26'&&id===ids[2])return {
+      ok:false,status:502,json:async()=>({etapa:'analytics'})
+    }
+    return {ok:true,json:async()=>({
+      day,id,rows:[{status:'CONCLUDED',count:3},{status:'CANCELLED',count:1}]
+    })}
+  }
+  const module=new Function('document','fetch',source+';return {mount,compare}')(document,fetchMock)
+  module.mount({
+    db:{auth:{getSession:async()=>({data:{session:{access_token:'sessao-ficticia'}}})}},
+    readControl:async()=>controls
+  })
+  await elements.maestroAuditWeek.onclick()
+  const summary=elements.maestroAuditResult.children.find(x=>
+    x.textContent?.startsWith('Concordantes:'))?.textContent
+  assert.match(summary,/Concordantes: 53/)
+  assert.match(summary,/Divergentes: 1/)
+  assert.match(summary,/Pendentes: 1/)
+  assert.match(summary,/Erros de consulta: 1/)
+  assert.equal(elements.maestroAuditDownload.disabled,false)
+})
