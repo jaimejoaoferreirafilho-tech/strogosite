@@ -203,3 +203,11 @@ Decisão administrativa: contagens físicas segunda e quinta, antes das 09h e an
 ## 30/11/2026 — Maestro Core e conferência iFood
 
 Apurar as diferenças entre as duas extrações. Comparar o próximo arquivo privado da mesma janela e manter a versão original como referência. O ZIP aponta 12 divergências de tamanho em 106 produto-dias e quatro cancelamentos parciais. Analytics por status não resolve itens e opções por pedido. Avaliar Order e Events para auditoria prospectiva, com homologação e permissões próprias. Manter Toqan, baixa de estoque bloqueada, inventário e aprovações já previstos. Não iniciar polling ou reconhecimento de eventos nesta fase.
+
+
+## P0 — Maestro Core: autorização Order e Events e conferência por item
+**Status 30/11/2026:** Analytics iFood direto já disponível nas oito operações; consulta real do detalhe Order devolveu HTTP 403; Events não testado. É necessário verificar no Portal do Desenvolvedor os módulos que podem ser adicionados ao app centralizado `maestro-jamall` e os critérios de homologação aplicáveis. Solicitar ao iFood, mediante autorização da administração, acesso a **Order** e **Events** com foco em leitura segura dos itens, adicionais e cancelamentos, esclarecendo se a homologação exige recebimento/acknowledgment e operações de PDV. Não prometer que liberação é automática. Não ativar processamento nem baixas de estoque sem validação, mapeamento e inventário inicial.
+
+## P1 — Validar a auditoria Maestro de sete dias com dados reais
+**Estado:** IMPLEMENTADO — AGUARDANDO VALIDAÇÃO AUTENTICADA. Commits `bf8ea148`, `8c9f630`, teste `9730552`; Vercel do commit da tela observado READY. O botão lê o controle Toqan no navegador e gera CSV com as 56 conferências por período. Simulação 53/1/1/1 aprovada; falta execução do teste automatizado em CI e sessão admin real.
+**Próximas ações:** selecionar CSV `CONTROLE_COLETA_IFOOD.csv` do ZIP mais recente, data final, clicar `Auditar 7 dias`, baixar CSV; confirmar quantidade de lojas/dias, classificação de PRELIMINAR, zero SEM_VENDAS, diferenças e falhas. Arquivar os dois relatórios originais; nunca corrigir diferenças somando/compensando lojas. Examinar 12 divergências históricas e +10 pedidos (18–24/11) por dia e loja quando detalhe por pedido for autorizado.
