@@ -263,3 +263,7 @@ Etapa 5 bloqueada pelo pedido de referência 3821 cancelado. Solicitar novo pedi
 
 ## 01/12/2026 — Reinício da homologação
 Iniciar nova homologação EVENTS/ORDER do maestro-orders. Repetir evidências das cinco etapas; na última, acompanhar imediatamente o UUID de referência, confirmar quando necessário e verificar CON antes do prazo. Não alterar dados reais ou simular evidências.
+
+
+## 01/12/2026 — Ciclo completo na nova homologação
+Etapa 5 tecnicamente comprovada para referência correta 8260. Usuária orientada a anexar captura e finalizar; aguardar status oficial do portal antes de declarar homologação aprovada. Testes automatizados ainda pendentes; preservar Toqan e bloqueio de baixas automáticas.
