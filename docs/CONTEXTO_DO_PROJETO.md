@@ -179,3 +179,7 @@ Nova área `dashboard` em Lista Semanal, com filtros cidade, marca, múltiplas l
 
 ## 01/12/2026 — Maestro Orders: homologação PDV
 Suporte iFood informou ao usuário que PDV separado pode coexistir sem atuar no fluxo real, mas exige homologação integral Order/Events. Aplicativo de teste centralizado autorizado em Merchant, Order, Events; loja fictícia exclusiva c641c6cd-d481-4d51-a038-babd4eb74b97. Variáveis TEST separadas na Vercel. API GET administrativa isolada (78bb370), painel Vendas (e00988b), sem comandos operacionais. Sintaxe validada; autenticação real e status pendentes de clique admin. Webhook, evidências e demais etapas ainda pendentes. Preservar Analytics, Toqan e estoque.
+
+
+## 01/12/2026 — Cancelamento e expedição na loja fictícia
+O painel administrativo consulta os motivos do pedido, revalida o código escolhido e acompanha o evento após a solicitação. Aceite HTTP 202 deixa o resultado pendente. A loja fictícia dispõe também de pronto para retirada após confirmação e despacho de entrega própria após o evento RTP. Credenciais TEST e conferência do merchant continuam obrigatórias.
