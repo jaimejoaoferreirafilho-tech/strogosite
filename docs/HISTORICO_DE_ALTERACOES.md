@@ -375,3 +375,7 @@ Commit `b0e6c2a`: a consulta de eventos do painel passou a filtrar explicitament
 
 ## 01/12/2026 — Diagnóstico de cancelamento HTTP 400
 Usuária confirmou que não iniciou cancelamento 4589. Novo teste com motivo 502 retornou HTTP 400 sem detalhe. Commit 01d1778 preserva payload reason string conforme documentação oficial, reconhece códigos de erro inclusive aninhados e relê eventos após rejeição. Não foi executado novo POST nem teste automatizado nesta sessão.
+
+
+## 01/12/2026 — InvalidParameter no pedido 9661
+Pedido 9661, motivo 503, HTTP 400 InvalidParameter confirmado pela usuária. Commit b06c2aa acrescenta mensagem sanitizada do iFood ao diagnóstico; não altera payload. Causa específica ainda desconhecida; novo teste não executado.
