@@ -191,3 +191,7 @@ O painel administrativo de pedidos fictícios deve restringir a listagem ao merc
 
 ## 01/12/2026 — Diagnóstico de cancelamento HTTP 400
 Em rejeição HTTP 400 de cancelamento, consultar novamente eventos do mesmo merchant/pedido e distinguir códigos de erro documentados; não repetir POST automaticamente.
+
+
+## 01/12/2026 — InvalidParameter no pedido 9661
+Manter reason como string conforme guia e referência oficial; exibir mensagem de validação sanitizada apenas na rota administrativa de teste.
