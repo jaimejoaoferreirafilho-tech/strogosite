@@ -383,3 +383,7 @@ Pedido 9661, motivo 503, HTTP 400 InvalidParameter confirmado pela usuária. Com
 
 ## 01/12/2026 — Campo cancellationCode exigido pela API real
 Pedido 4438, motivo 503: HTTP 400 Invalid cancellation request: Field 'cancellationCode' is required. Causa comprovada pelo retorno real. Commit 692f356 troca reason por cancellationCode; 236caba atualiza asserção do teste simulado. Testes não executados nesta sessão.
+
+
+## 01/12/2026 — Cancelamento validado no pedido 8031
+Usuária apresentou captura do pedido 8031 após comando de cancelamento: Etapa confirmada · Evento: Cancelado. Supabase confirma novos eventos CAN/CAR às 14h31 (Brasília), mas o UUID do displayId 8031 não foi verificado independentemente. O painel só entra no acompanhamento após HTTP 202. Correção cancellationCode validada na prática.
