@@ -355,3 +355,7 @@ Nova área `dashboard` em Lista Semanal, com filtros cidade, marca, múltiplas l
 
 ### 30/11/2026 — Atualização automática do dashboard
 Corrigido comportamento observado no print administrativo: filtros limpavam cartões e aguardavam botão manual. Agora mudanças disparam consulta após 350 ms, cancelam requisições obsoletas e exibem progresso e detalhes HTTP. Commit b884942; sintaxe validada. Acumulado anual de oito lojas requer 88 consultas mensais para janeiro a novembro; disponibilidade real do histórico ainda depende de teste autenticado. Não substituir dados ausentes por zero.
+
+
+### 01/12/2026 — Pedidos por fornecedor
+Cotações regeneram pedidos a partir do rascunho atual, incluindo fornecedor histórico sem clique individual; texto inicial Pedido, todas as cidades, somente selecionados (18f0733). Formatação comercial usa pack_qty e pack_unit do produto, preserva quantidade de estoque entre parênteses; fração de embalagem sinalizada sem arredondamento (ce04c72). Sintaxe e exemplos de conversão testados; sessão administrativa real pendente.
