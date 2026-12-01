@@ -379,3 +379,7 @@ Usuária confirmou que não iniciou cancelamento 4589. Novo teste com motivo 502
 
 ## 01/12/2026 — InvalidParameter no pedido 9661
 Pedido 9661, motivo 503, HTTP 400 InvalidParameter confirmado pela usuária. Commit b06c2aa acrescenta mensagem sanitizada do iFood ao diagnóstico; não altera payload. Causa específica ainda desconhecida; novo teste não executado.
+
+
+## 01/12/2026 — Campo cancellationCode exigido pela API real
+Pedido 4438, motivo 503: HTTP 400 Invalid cancellation request: Field 'cancellationCode' is required. Causa comprovada pelo retorno real. Commit 692f356 troca reason por cancellationCode; 236caba atualiza asserção do teste simulado. Testes não executados nesta sessão.
