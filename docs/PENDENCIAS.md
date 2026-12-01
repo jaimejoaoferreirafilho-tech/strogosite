@@ -287,3 +287,7 @@ Validar protótipo maestro-preview/index.html na branch design/maestro-preview e
 
 ## Preview Vercel
 Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejsg-jaimejoaoferreirafilho-4583s-projects.vercel.app/maestro-preview/ . Validação visual e navegação em navegador pendentes; sem promoção à produção.
+
+
+## Aprovação visual — 01/12/2026
+Evoluir dashboard executivo com indicadores prioritários reais e confiáveis, aprofundamento por painel, validação de navegação e melhorias iterativas. Manter preview isolado até validação; homologação independente.
