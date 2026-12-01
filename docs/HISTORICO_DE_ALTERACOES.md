@@ -419,3 +419,7 @@ Recebido dossiê de continuidade original; criada síntese de integração docs/
 
 ## 01/12/2026 — Arquitetura visual
 Registrada proposta de identidade visual e navegação Maestro; sem alterações operacionais.
+
+
+## 01/12/2026 — Protótipo visual orgânico
+Criado maestro-preview/index.html no commit bcd7335, protótipo estático navegável, sem dados reais ou chamadas de API. Main não alterada. Teste visual e deploy pendentes.
