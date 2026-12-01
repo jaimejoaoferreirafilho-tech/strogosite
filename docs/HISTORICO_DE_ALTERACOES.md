@@ -423,3 +423,7 @@ Registrada proposta de identidade visual e navegação Maestro; sem alterações
 
 ## 01/12/2026 — Protótipo visual orgânico
 Criado maestro-preview/index.html no commit bcd7335, protótipo estático navegável, sem dados reais ou chamadas de API. Main não alterada. Teste visual e deploy pendentes.
+
+
+## Preview Vercel
+Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejsg-jaimejoaoferreirafilho-4583s-projects.vercel.app/maestro-preview/ . Validação visual e navegação em navegador pendentes; sem promoção à produção.
