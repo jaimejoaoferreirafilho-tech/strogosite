@@ -215,3 +215,7 @@ Despacho de entrega própria validado no painel no pedido fictício 9661 após R
 
 ## 01/12/2026 — Etapa final do portal iFood
 Portal iFood Developer etapa 5/5 exige exibir Concluído para o pedido de referência específico; conclusão automática, sem comando adicional.
+
+
+## 01/12/2026 — Reinício da homologação
+Reiniciar homologação do mesmo aplicativo maestro-orders, módulos EVENTS e ORDER, preservando código e credenciais TEST existentes.
