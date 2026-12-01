@@ -251,3 +251,7 @@ Cancelamento pelo painel validado com pedido 8031; falta conferir eventual aceit
 
 ## 01/12/2026 — Pronto para retirada validado
 Pronto para retirada validado na prática. Próximo: atualizar lista, despachar pedido com RTP se entrega própria e botão disponível; caso contrário selecionar pedido de entrega própria. Confirmar DSP e roteiro oficial.
+
+
+## 01/12/2026 — Despacho validado
+Despacho validado na prática. Próximo passo: conferir roteiro e status de homologação no portal iFood Developer, identificar etapas restantes e acompanhar CON quando aplicável. Não declarar homologação integral aprovada antes do portal. Reexecutar testes automatizados pendentes.
