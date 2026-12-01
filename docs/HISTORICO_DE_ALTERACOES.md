@@ -399,3 +399,7 @@ Captura do pedido 9661 confirma despacho. Supabase registra sequência PLC, CFM,
 
 ## 01/12/2026 — Etapa final do portal iFood
 Captura do portal mostra quatro etapas verdes e etapa 5 ativa. Pedido 3821 UUID c78467f9-5f83-48bf-b8db-c99f870d8517: Supabase registra PLC às 14:29:26, CAN e CAR às 14:37:25 Brasília, sem CON. Não adulterar status nem evidências.
+
+
+## 01/12/2026 — Reinício da homologação
+Portal exibiu homologação Cancelado, última etapa Pedido concluído, em captura de 01/12/2026 às 19h23. Usuária relata demora no retorno. Causa formal do cancelamento não confirmada. Quatro etapas anteriores haviam sido concluídas no portal.
