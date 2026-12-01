@@ -199,3 +199,7 @@ Manter reason como string conforme guia e referência oficial; exibir mensagem d
 
 ## 01/12/2026 — Campo cancellationCode exigido pela API real
 Substitui orientação anterior de payload reason: a API real de homologação exige cancellationCode no corpo JSON de requestCancellation. O valor continua sendo o código retornado pela consulta de motivos.
+
+
+## 01/12/2026 — Cancelamento validado no pedido 8031
+Cancelamento via cancellationCode validado na interface administrativa em pedido fictício 8031, com evento CAN confirmado. Manter isolamento do merchant TEST.
