@@ -411,3 +411,7 @@ Nova sessão: conectividade validada, 8260 confirmado, 8509 cancelado conforme c
 
 ## 01/12/2026 — Relatório oficial 50/60 e estratégia de confirmação
 Relatório oficial da segunda tentativa: REJECTED 50/60, cinco cenários aprovados (heartbeat, Firefly Audit, cancelamento, despacho imediato e agendado), Pedido Confirmado 0/10. Supabase registra quatro PLC simultâneos às 19:26:50, dois com CFM e dois apenas PLC/CAN. Hipótese principal: cenário específico não confirmado; relatório não identifica UUID do cenário reprovado. Pedido 8260 teve CON antes de CAN posterior. Orientação anterior de confirmar apenas um pedido foi insuficiente. Sem alteração de código.
+
+
+## 01/12/2026 — Integração da visão cognitiva original
+Recebido dossiê de continuidade original; criada síntese de integração docs/MAESTRO_VISAO_COGNITIVA.md (dd275d4). Nenhuma mudança de código, banco ou credenciais. Dois documentos adicionais aguardados.
