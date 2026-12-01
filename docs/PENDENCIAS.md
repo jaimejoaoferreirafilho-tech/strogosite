@@ -227,3 +227,7 @@ Suporte iFood informou ao usuário que PDV separado pode coexistir sem atuar no 
 
 ## 01/12/2026 — Cancelamento e expedição na loja fictícia
 Na loja fictícia, usar pedido ativo, selecionar motivo atual e observar aceite e evento CAN do mesmo pedido ou CARF em caso de recusa. Registrar número e horários para evidência. Em outro pedido confirmado, validar pronto para retirada e, em entrega própria, despacho após RTP. Registrar resultado no roteiro oficial do portal. Sem evidência de aprovação iFood até esta atualização.
+
+
+## 01/12/2026 — Retomada da homologação após correção do Work
+Verificado commit `7255511` publicado na Vercel (READY), com 14 casos simulados no repositório; não equivale a teste real autenticado. Supabase contém eventos PLC, CFM, CAR, CAN, CON para pedidos fictícios, mas sem vínculo comprovado com o último acionamento do painel. Commit complementar `b0e6c2a` filtra merchant no painel e melhora diagnóstico de resposta/eventos. Próximo passo: administração entrar em `/lista-semanal/`, abrir seção Vendas e consultar pedidos fictícios; em pedido novo ativo, executar cancelamento com motivo válido e registrar HTTP + evento específico do mesmo order_id. Em pedido diferente, validar confirmação, pronto e despacho se modalidade permitir. Evidências devem ser associadas a pedidos/horários; não declarar homologação concluída ou desativar Toqan. Verificar publicação do commit complementar e corrigir erros reais observados antes de repetir tentativas.
