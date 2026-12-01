@@ -42,7 +42,7 @@ for(const [name,query,options,status,endpoint] of [
     const {res,sent}=await run(t,query,options)
     assert.equal(res.code,status)
     assert.deepEqual(sent.map(x=>x[0]),endpoint?[endpoint]:[])
-    if(endpoint==='requestCancellation')assert.deepEqual(JSON.parse(sent[0][1]),{reason:query.reason})
+    if(endpoint==='requestCancellation')assert.deepEqual(JSON.parse(sent[0][1]),{cancellationCode:query.reason})
     if(query.action==='reasons')assert.deepEqual(res.body.reasons,[])
   })
 }
