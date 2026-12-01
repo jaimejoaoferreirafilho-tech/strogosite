@@ -183,3 +183,7 @@ Suporte iFood informou ao usuário que PDV separado pode coexistir sem atuar no 
 
 ## 01/12/2026 — Cancelamento e expedição na loja fictícia
 O painel administrativo consulta os motivos do pedido, revalida o código escolhido e acompanha o evento após a solicitação. Aceite HTTP 202 deixa o resultado pendente. A loja fictícia dispõe também de pronto para retirada após confirmação e despacho de entrega própria após o evento RTP. Credenciais TEST e conferência do merchant continuam obrigatórias.
+
+
+## 01/12/2026 — Segurança e estados na homologação Orders
+O painel administrativo de pedidos fictícios deve restringir a listagem ao merchant de testes e diferenciar resposta HTTP de confirmação pelo evento correspondente. Uma resposta 202 indica solicitação aceita para processamento, não conclusão de cancelamento, confirmação ou expedição. Preservar exclusividade da loja fictícia, Toqan, Analytics e bloqueio de movimentações de estoque.
