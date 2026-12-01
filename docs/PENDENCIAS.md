@@ -243,3 +243,7 @@ Obter mensagem detalhada InvalidParameter após deploy b06c2aa em pedido novo; s
 
 ## 01/12/2026 — Campo cancellationCode exigido pela API real
 Retestar pedido fictício ativo após publicação da correção cancellationCode. Registrar HTTP 202 e CAN do mesmo pedido; ainda não comprovados. Não repetir alteração de payload sem evidência.
+
+
+## 01/12/2026 — Cancelamento validado no pedido 8031
+Cancelamento pelo painel validado com pedido 8031; falta conferir eventual aceite no roteiro oficial iFood Developer. Próxima etapa: pedido fictício novo, confirmar se PLC, marcar pronto após CFM e verificar RTP; despacho somente entrega própria após RTP. Registrar evidências. Testes automatizados atualizados mas ainda sem nova execução.
