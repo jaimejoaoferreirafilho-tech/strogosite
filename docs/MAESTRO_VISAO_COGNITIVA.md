@@ -23,3 +23,7 @@ Encerrar testes com critérios claros; não reabrir fundamentos sem falha real. 
 Diretor Comercial já modelado no projeto original (texto integral não recebido). Diretor de Produção é próximo caso: modelar sob v1.1; concluir quando modelagem completa, apontando somente incompatibilidades reais e menor emenda. Necessidade de CEO Cognitivo só testável por interação entre Diretores.
 Mapeamento proposto, não implementação aprovada: vendas/iFood → demanda; contagem/estoque → disponibilidade; compras/cotação → abastecimento; OP/fichas → planejamento, rendimento e custo; cargas → logística; escalas → capacidade. Primeira aplicação possível: recomendação de produção baseada em estoque confiável, demanda e capacidade, com aprovação humana, evidências e prazo. Não declarar módulos atuais IOs completas sem demonstrar ciclo e utilidade.
 Preservar homologação Orders, Toqan, dados reais, permissões e bloqueio de baixa automática. Aguardar os dois documentos adicionais antes de consolidar contratos integrais ou alterar arquitetura operacional. Não bloquear manutenção e homologação durante a espera.
+
+
+## 01/12/2026 — Arquitetura visual
+A expressão visual da organização cognitiva segue docs/MAESTRO_DESIGN_E_NAVEGACAO.md; não representar capacidades hipotéticas como ativas.
