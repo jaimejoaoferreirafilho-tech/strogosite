@@ -227,3 +227,7 @@ Nova homologação: ciclo completo do pedido fictício 8260 validado, incluindo 
 
 ## 01/12/2026 — Relatório oficial 50/60 e estratégia de confirmação
 Homologação avalia seis cenários técnicos apesar de cinco etapas visuais. Na etapa 2, identificar todos os pedidos gerados e confirmar os quatro quando não houver instrução específica em contrário; preservar referência de cada cenário.
+
+
+## 01/12/2026 — Integração da visão cognitiva original
+A visão original de Organização Cognitiva passa a orientar a evolução do Maestro Core. Consultar docs/MAESTRO_VISAO_COGNITIVA.md junto aos três documentos permanentes. Contratos IO e Diretor v1.1 preservados conceitualmente; textos integrais ainda não recebidos.
