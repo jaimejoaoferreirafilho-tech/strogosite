@@ -259,3 +259,7 @@ Despacho validado na prática. Próximo passo: conferir roteiro e status de homo
 
 ## 01/12/2026 — Etapa final do portal iFood
 Etapa 5 bloqueada pelo pedido de referência 3821 cancelado. Solicitar novo pedido de referência/reinício apenas da etapa se disponível no portal; confirmar e seguir fluxo exigido antes de expiração. Se não houver opção, suporte iFood. Enviar captura de Concluído somente para referência correta.
+
+
+## 01/12/2026 — Reinício da homologação
+Iniciar nova homologação EVENTS/ORDER do maestro-orders. Repetir evidências das cinco etapas; na última, acompanhar imediatamente o UUID de referência, confirmar quando necessário e verificar CON antes do prazo. Não alterar dados reais ou simular evidências.
