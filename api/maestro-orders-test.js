@@ -83,7 +83,16 @@ module.exports=async function handler(req,res) {
       }
       const response=await request(suffix,{method:'POST',...(body?{headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})})
       const err=response.ok?{}:await response.json().catch(()=>({}))
-      return res.status(response.status===202?200:502).json({etapa:stage,http:response.status,orderId:id,aguardandoEvento:response.status===202,erro:typeof err?.code==='string'?err.code.slice(0,100):null})
+      const known={InvalidParameter:'Parâmetro inválido',OrderExceededCancellationDeadline:'Prazo de cancelamento excedido',OrderHasACancellationInProgress:'Cancelamento em andamento',OrderNotFound:'Pedido não encontrado'}
+      const candidates=[err?.code,err?.error?.code,err?.errors?.[0]?.code,err?.errorCode]
+      const errorCode=candidates.find(x=>typeof x==='string'&&/^[a-zA-Z][a-zA-Z0-9_.-]{0,99}$/.test(x))
+      let latestCodes=codes
+      if(response.status===400&&action==='cancel'){
+        const latest=await fetch(project+'/rest/v1/maestro_orders_test_events?merchant_id=eq.'+merchantId+'&order_id=eq.'+id+'&select=code&order=received_at.desc',options).catch(()=>null)
+        if(latest?.ok)latestCodes=(await latest.json()).map(e=>e.code)
+      }
+      const diagnostic=errorCode?(known[errorCode]||errorCode):latestCodes.includes('CAN')?'Pedido já cancelado':latestCodes.includes('CAR')?'Solicitação de cancelamento registrada; verificar eventos':response.status===204?'Nenhuma política de cancelamento disponível':response.status===400?'iFood rejeitou sem código de erro reconhecido; verificar prazo e estado do pedido':null
+      return res.status(response.status===202?200:502).json({etapa:stage,http:response.status,orderId:id,aguardandoEvento:response.status===202,erro:response.status===202?null:diagnostic,codes:latestCodes})
     }
     const status=await fetch(base+'/merchant/v1.0/merchants/'+merchantId+'/status',{headers:{Authorization:'Bearer '+t.accessToken},redirect:'error',signal:AbortSignal.timeout(7000)})
     if(!status.ok)return res.status(502).json({etapa:'status',autenticado:true,http:status.status})
