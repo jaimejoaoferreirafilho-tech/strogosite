@@ -231,3 +231,7 @@ Homologação avalia seis cenários técnicos apesar de cinco etapas visuais. Na
 
 ## 01/12/2026 — Integração da visão cognitiva original
 A visão original de Organização Cognitiva passa a orientar a evolução do Maestro Core. Consultar docs/MAESTRO_VISAO_COGNITIVA.md junto aos três documentos permanentes. Contratos IO e Diretor v1.1 preservados conceitualmente; textos integrais ainda não recebidos.
+
+
+## 01/12/2026 — Arquitetura visual
+Nova diretriz de experiência: orgânica, intuitiva, clean e futurista; consultar docs/MAESTRO_DESIGN_E_NAVEGACAO.md.
