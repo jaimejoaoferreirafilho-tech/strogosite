@@ -271,3 +271,7 @@ Etapa 5 tecnicamente comprovada para referência correta 8260. Usuária orientad
 
 ## 01/12/2026 — Relatório oficial 50/60 e estratégia de confirmação
 Reiniciar homologação após rejeição 50/60. Na etapa 2 confirmar todos os pedidos novos elegíveis conforme instruções do portal e comprovar CFM individual; identificar referências específicas antes de cancelar/despachar. Se falhar novamente, investigar logs e solicitar UUID do cenário ao suporte. Não ativar estoque nem desativar Toqan.
+
+
+## 01/12/2026 — Integração da visão cognitiva original
+Receber dois documentos adicionais, reconciliar com dossiê e código existente, recuperar contratos integrais IO/Diretor e modelagem Comercial, então modelar Produção com caso real e critérios de encerramento. Não criar CEO Cognitivo preventivamente. Homologação iFood continua prioritária e independente.
