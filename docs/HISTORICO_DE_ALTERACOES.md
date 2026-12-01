@@ -395,3 +395,7 @@ Captura do pedido 9661 mostra Etapa confirmada · Evento: Pronto para retirada. 
 
 ## 01/12/2026 — Despacho validado
 Captura do pedido 9661 confirma despacho. Supabase registra sequência PLC, CFM, DDCR, RTP, DSP para UUID 178d2f1a-10bf-48a0-9d4a-0d4cc5a1bb15, DSP às 14:36:31 Brasília. Associação independente do displayId ao UUID não verificada; sequência e horários corroboram captura. Sem mudança de código.
+
+
+## 01/12/2026 — Etapa final do portal iFood
+Captura do portal mostra quatro etapas verdes e etapa 5 ativa. Pedido 3821 UUID c78467f9-5f83-48bf-b8db-c99f870d8517: Supabase registra PLC às 14:29:26, CAN e CAR às 14:37:25 Brasília, sem CON. Não adulterar status nem evidências.
