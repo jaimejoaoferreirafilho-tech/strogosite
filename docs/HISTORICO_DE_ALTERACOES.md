@@ -391,3 +391,7 @@ Usuária apresentou captura do pedido 8031 após comando de cancelamento: Etapa 
 
 ## 01/12/2026 — Pronto para retirada validado
 Captura do pedido 9661 mostra Etapa confirmada · Evento: Pronto para retirada. Supabase registra RTP às 14:34:34 de Brasília, UUID 178d2f1a-10bf-48a0-9d4a-0d4cc5a1bb15; associação independente ao displayId não verificada. Nenhuma alteração de código necessária.
+
+
+## 01/12/2026 — Despacho validado
+Captura do pedido 9661 confirma despacho. Supabase registra sequência PLC, CFM, DDCR, RTP, DSP para UUID 178d2f1a-10bf-48a0-9d4a-0d4cc5a1bb15, DSP às 14:36:31 Brasília. Associação independente do displayId ao UUID não verificada; sequência e horários corroboram captura. Sem mudança de código.
