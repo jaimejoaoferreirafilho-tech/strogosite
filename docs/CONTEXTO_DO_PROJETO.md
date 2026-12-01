@@ -239,3 +239,7 @@ Nova diretriz de experiência: orgânica, intuitiva, clean e futurista; consulta
 
 ## 01/12/2026 — Protótipo visual orgânico
 Diretriz aprovada: organicidade, linhas finas, tons naturais e visão integrada. Desenvolvimento isolado na branch design/maestro-preview.
+
+
+## Preview Vercel
+Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejsg-jaimejoaoferreirafilho-4583s-projects.vercel.app/maestro-preview/ . Validação visual e navegação em navegador pendentes; sem promoção à produção.
