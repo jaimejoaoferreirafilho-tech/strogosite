@@ -203,3 +203,7 @@ Substitui orientação anterior de payload reason: a API real de homologação e
 
 ## 01/12/2026 — Cancelamento validado no pedido 8031
 Cancelamento via cancellationCode validado na interface administrativa em pedido fictício 8031, com evento CAN confirmado. Manter isolamento do merchant TEST.
+
+
+## 01/12/2026 — Pronto para retirada validado
+Comando pronto para retirada validado na interface de homologação no pedido 9661; evento RTP recebido.
