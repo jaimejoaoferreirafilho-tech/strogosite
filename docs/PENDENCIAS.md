@@ -275,3 +275,7 @@ Reiniciar homologação após rejeição 50/60. Na etapa 2 confirmar todos os pe
 
 ## 01/12/2026 — Integração da visão cognitiva original
 Receber dois documentos adicionais, reconciliar com dossiê e código existente, recuperar contratos integrais IO/Diretor e modelagem Comercial, então modelar Produção com caso real e critérios de encerramento. Não criar CEO Cognitivo preventivamente. Homologação iFood continua prioritária e independente.
+
+
+## 01/12/2026 — Arquitetura visual
+Inventariar interface atual e prototipar navegação isolada para validação antes de migração; preservar homologação e fluxos existentes.
