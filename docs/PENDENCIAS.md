@@ -279,3 +279,7 @@ Receber dois documentos adicionais, reconciliar com dossiê e código existente,
 
 ## 01/12/2026 — Arquitetura visual
 Inventariar interface atual e prototipar navegação isolada para validação antes de migração; preservar homologação e fluxos existentes.
+
+
+## 01/12/2026 — Protótipo visual orgânico
+Validar protótipo maestro-preview/index.html na branch design/maestro-preview em desktop/mobile e revisar navegação antes de integrar indicadores ou mesclar. Preservar homologação.
