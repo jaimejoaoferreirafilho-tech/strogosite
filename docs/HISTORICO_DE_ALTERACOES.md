@@ -367,3 +367,7 @@ Suporte iFood informou ao usuário que PDV separado pode coexistir sem atuar no 
 
 ## 01/12/2026 — Cancelamento e expedição na loja fictícia
 A captura do teste mostrava descrição preenchida e reason igual a undefined. O snapshot anterior já bloqueava esse literal, mas descartava motivos em formato de string e um campo inválido podia ocultar outro código válido. Corrigidos o tratamento por pedido, a mensagem para lista vazia e o acompanhamento de eventos. Implementados comandos de pronto e despacho por modalidade. Sintaxe e 14 cenários simulados aprovados. Evidência histórica de CAN no webhook não associa o evento à solicitação do painel. Validação ponta a ponta pendente.
+
+
+## 01/12/2026 — Correção complementar do painel de homologação Orders
+Commit `b0e6c2a`: a consulta de eventos do painel passou a filtrar explicitamente o merchant fictício; após o comando o painel mostra o status HTTP do iFood; evento esperado é distinguido de CAN/CON/CARF não correspondente à ação. Código alterado somente na tela `lista-semanal/index.html`. Esta alteração ainda aguarda validação autenticada e confirmação de deploy; não foi efetuado novo POST ao iFood nem alterado pedido ou estoque nesta sessão.
