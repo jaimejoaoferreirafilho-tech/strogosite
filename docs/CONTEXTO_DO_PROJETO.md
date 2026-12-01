@@ -219,3 +219,7 @@ Portal iFood Developer etapa 5/5 exige exibir Concluído para o pedido de refer�
 
 ## 01/12/2026 — Reinício da homologação
 Reiniciar homologação do mesmo aplicativo maestro-orders, módulos EVENTS e ORDER, preservando código e credenciais TEST existentes.
+
+
+## 01/12/2026 — Ciclo completo na nova homologação
+Nova homologação: ciclo completo do pedido fictício 8260 validado, incluindo CON automático e exibição Concluído; UUID coincide com referência oficial.
