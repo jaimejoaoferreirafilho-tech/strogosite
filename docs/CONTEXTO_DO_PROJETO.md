@@ -195,3 +195,7 @@ Em rejeição HTTP 400 de cancelamento, consultar novamente eventos do mesmo mer
 
 ## 01/12/2026 — InvalidParameter no pedido 9661
 Manter reason como string conforme guia e referência oficial; exibir mensagem de validação sanitizada apenas na rota administrativa de teste.
+
+
+## 01/12/2026 — Campo cancellationCode exigido pela API real
+Substitui orientação anterior de payload reason: a API real de homologação exige cancellationCode no corpo JSON de requestCancellation. O valor continua sendo o código retornado pela consulta de motivos.
