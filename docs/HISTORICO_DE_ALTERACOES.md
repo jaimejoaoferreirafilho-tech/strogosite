@@ -359,3 +359,7 @@ Corrigido comportamento observado no print administrativo: filtros limpavam cart
 
 ### 01/12/2026 — Pedidos por fornecedor
 Cotações regeneram pedidos a partir do rascunho atual, incluindo fornecedor histórico sem clique individual; texto inicial Pedido, todas as cidades, somente selecionados (18f0733). Formatação comercial usa pack_qty e pack_unit do produto, preserva quantidade de estoque entre parênteses; fração de embalagem sinalizada sem arredondamento (ce04c72). Sintaxe e exemplos de conversão testados; sessão administrativa real pendente.
+
+
+## 01/12/2026 — Maestro Orders: homologação PDV
+Suporte iFood informou ao usuário que PDV separado pode coexistir sem atuar no fluxo real, mas exige homologação integral Order/Events. Aplicativo de teste centralizado autorizado em Merchant, Order, Events; loja fictícia exclusiva c641c6cd-d481-4d51-a038-babd4eb74b97. Variáveis TEST separadas na Vercel. API GET administrativa isolada (78bb370), painel Vendas (e00988b), sem comandos operacionais. Sintaxe validada; autenticação real e status pendentes de clique admin. Webhook, evidências e demais etapas ainda pendentes. Preservar Analytics, Toqan e estoque.
