@@ -17,3 +17,7 @@ Referência visual aprovada: marfim, porcelana, areia, cobre, sálvia, grafite; 
 
 ## Aprovação visual — 01/12/2026
 Identidade visual 0.1 aprovada pela usuária. Preservar delicadeza, profissionalismo, confiança, simplicidade, organicidade e linhas finas. Aumentar densidade informacional útil da primeira página sem poluição; aperfeiçoar diariamente conforme uso real. Painéis comercial, financeiro, produção, abastecimento, logística, pessoas, organização cognitiva e decisões são proposta incremental, não módulos ativos.
+
+
+## Identidade da empresa — 01/12/2026
+Preview d355c1d: logo original assets/logo.png com tratamento monocromático cobre via CSS, cabeçalho sticky compartilhado entre ambientes; preservar original e identidade Maestro. Painéis executivos ampliados, sem dados inventados. Validar contraste, transparência da logo, responsividade e navegação em browser; integração real pendente. Main intacta.
