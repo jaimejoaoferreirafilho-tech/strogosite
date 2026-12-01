@@ -415,3 +415,7 @@ Relatório oficial da segunda tentativa: REJECTED 50/60, cinco cenários aprovad
 
 ## 01/12/2026 — Integração da visão cognitiva original
 Recebido dossiê de continuidade original; criada síntese de integração docs/MAESTRO_VISAO_COGNITIVA.md (dd275d4). Nenhuma mudança de código, banco ou credenciais. Dois documentos adicionais aguardados.
+
+
+## 01/12/2026 — Arquitetura visual
+Registrada proposta de identidade visual e navegação Maestro; sem alterações operacionais.
