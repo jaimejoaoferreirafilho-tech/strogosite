@@ -187,3 +187,7 @@ O painel administrativo consulta os motivos do pedido, revalida o código escolh
 
 ## 01/12/2026 — Segurança e estados na homologação Orders
 O painel administrativo de pedidos fictícios deve restringir a listagem ao merchant de testes e diferenciar resposta HTTP de confirmação pelo evento correspondente. Uma resposta 202 indica solicitação aceita para processamento, não conclusão de cancelamento, confirmação ou expedição. Preservar exclusividade da loja fictícia, Toqan, Analytics e bloqueio de movimentações de estoque.
+
+
+## 01/12/2026 — Diagnóstico de cancelamento HTTP 400
+Em rejeição HTTP 400 de cancelamento, consultar novamente eventos do mesmo merchant/pedido e distinguir códigos de erro documentados; não repetir POST automaticamente.
