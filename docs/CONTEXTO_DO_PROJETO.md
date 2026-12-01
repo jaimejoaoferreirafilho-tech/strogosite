@@ -235,3 +235,7 @@ A visão original de Organização Cognitiva passa a orientar a evolução do Ma
 
 ## 01/12/2026 — Arquitetura visual
 Nova diretriz de experiência: orgânica, intuitiva, clean e futurista; consultar docs/MAESTRO_DESIGN_E_NAVEGACAO.md.
+
+
+## 01/12/2026 — Protótipo visual orgânico
+Diretriz aprovada: organicidade, linhas finas, tons naturais e visão integrada. Desenvolvimento isolado na branch design/maestro-preview.
