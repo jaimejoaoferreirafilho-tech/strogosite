@@ -427,3 +427,7 @@ Criado maestro-preview/index.html no commit bcd7335, protótipo estático naveg�
 
 ## Preview Vercel
 Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejsg-jaimejoaoferreirafilho-4583s-projects.vercel.app/maestro-preview/ . Validação visual e navegação em navegador pendentes; sem promoção à produção.
+
+
+## Aprovação visual — 01/12/2026
+01/12/2026 20:25: aprovação explícita da identidade visual do protótipo 0.1 pela usuária. Sem alteração operacional.
