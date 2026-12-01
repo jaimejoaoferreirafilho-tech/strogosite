@@ -387,3 +387,7 @@ Pedido 4438, motivo 503: HTTP 400 Invalid cancellation request: Field 'cancellat
 
 ## 01/12/2026 — Cancelamento validado no pedido 8031
 Usuária apresentou captura do pedido 8031 após comando de cancelamento: Etapa confirmada · Evento: Cancelado. Supabase confirma novos eventos CAN/CAR às 14h31 (Brasília), mas o UUID do displayId 8031 não foi verificado independentemente. O painel só entra no acompanhamento após HTTP 202. Correção cancellationCode validada na prática.
+
+
+## 01/12/2026 — Pronto para retirada validado
+Captura do pedido 9661 mostra Etapa confirmada · Evento: Pronto para retirada. Supabase registra RTP às 14:34:34 de Brasília, UUID 178d2f1a-10bf-48a0-9d4a-0d4cc5a1bb15; associação independente ao displayId não verificada. Nenhuma alteração de código necessária.
