@@ -223,3 +223,7 @@ Reiniciar homologação do mesmo aplicativo maestro-orders, módulos EVENTS e OR
 
 ## 01/12/2026 — Ciclo completo na nova homologação
 Nova homologação: ciclo completo do pedido fictício 8260 validado, incluindo CON automático e exibição Concluído; UUID coincide com referência oficial.
+
+
+## 01/12/2026 — Relatório oficial 50/60 e estratégia de confirmação
+Homologação avalia seis cenários técnicos apesar de cinco etapas visuais. Na etapa 2, identificar todos os pedidos gerados e confirmar os quatro quando não houver instrução específica em contrário; preservar referência de cada cenário.
