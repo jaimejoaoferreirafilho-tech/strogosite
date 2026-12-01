@@ -247,3 +247,7 @@ Retestar pedido fictício ativo após publicação da correção cancellationCod
 
 ## 01/12/2026 — Cancelamento validado no pedido 8031
 Cancelamento pelo painel validado com pedido 8031; falta conferir eventual aceite no roteiro oficial iFood Developer. Próxima etapa: pedido fictício novo, confirmar se PLC, marcar pronto após CFM e verificar RTP; despacho somente entrega própria após RTP. Registrar evidências. Testes automatizados atualizados mas ainda sem nova execução.
+
+
+## 01/12/2026 — Pronto para retirada validado
+Pronto para retirada validado na prática. Próximo: atualizar lista, despachar pedido com RTP se entrega própria e botão disponível; caso contrário selecionar pedido de entrega própria. Confirmar DSP e roteiro oficial.
