@@ -241,16 +241,16 @@ $('ordersList').onclick=async()=>{
         if(!confirm(title+' · '+(d.displayId||id)+'?'))return
         actions.inert=true
         try{
-          await call(id,action==='confirm'?'':action,'POST',reason)
+          const response=await call(id,action==='confirm'?'':action,'POST',reason)
           actions.replaceChildren()
-          out.textContent='Solicitação aceita pelo iFood. Aguardando evento do pedido…'
+          out.textContent='iFood retornou HTTP '+response.http+'. '+(response.aguardandoEvento?'Aguardando confirmação por evento…':'Confira o estado do pedido antes de considerar a ação concluída.')
           const expected={cancel:'CAN',confirm:'CFM',ready:'RTP',dispatch:'DSP'}[action]
           const since=awaitingSince
           for(let i=0;i<12&&card.isConnected;i++){
             const {data,error}=await db.from('maestro_orders_test_events').select('id,code').eq('order_id',id).in('code',[expected,'CAN','CON','CARF']).order('received_at',{ascending:false})
             if(error)throw error
             const ev=data.find(e=>!since.has(e.id))
-            if(ev){out.textContent='Evento recebido · '+(names[ev.code]||ev.code)+'. Atualize a lista para continuar.';return}
+            if(ev){out.textContent=(ev.code===expected?'Etapa confirmada':'Etapa não confirmada')+' · Evento: '+(names[ev.code]||ev.code)+'. Atualize a lista para conferir o estado do pedido.';return}
             await new Promise(resolve=>setTimeout(resolve,2500))
           }
           out.textContent='Ainda aguardando o evento. Atualize a lista para consultar o pedido.'
@@ -277,7 +277,7 @@ $('ordersList').onclick=async()=>{
   }
   const baseline=new Map()
   try{
-    const {data,error}=await db.from('maestro_orders_test_events').select('id,order_id,code,received_at').not('order_id','is',null).order('received_at',{ascending:false}).limit(100)
+    const {data,error}=await db.from('maestro_orders_test_events').select('id,order_id,code,received_at').eq('merchant_id','c641c6cd-d481-4d51-a038-babd4eb74b97').not('order_id','is',null).order('received_at',{ascending:false}).limit(100)
     if(error)throw error
     const groups=new Map()
     for(const e of data){
