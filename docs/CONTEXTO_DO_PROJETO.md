@@ -207,3 +207,7 @@ Cancelamento via cancellationCode validado na interface administrativa em pedido
 
 ## 01/12/2026 — Pronto para retirada validado
 Comando pronto para retirada validado na interface de homologação no pedido 9661; evento RTP recebido.
+
+
+## 01/12/2026 — Despacho validado
+Despacho de entrega própria validado no painel no pedido fictício 9661 após RTP; evento DSP recebido. Preservar restrição à loja TEST.
