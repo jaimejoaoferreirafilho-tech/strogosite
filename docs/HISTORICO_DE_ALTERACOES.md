@@ -407,3 +407,7 @@ Portal exibiu homologação Cancelado, última etapa Pedido concluído, em captu
 
 ## 01/12/2026 — Ciclo completo na nova homologação
 Nova sessão: conectividade validada, 8260 confirmado, 8509 cancelado conforme capturas; portal mostra quatro etapas verdes. Supabase comprova para UUID 63580cda-df69-49c6-a6f6-02de57c6c4f1 sequência PLC 19:26:50, CFM 19:28:18, DDCR 19:28:19, RTP 19:30:19, DSP 19:30:42, CON 19:31:03 (Brasília). Captura do painel exibe Concluído para referência 8260. Sem alterações de código.
+
+
+## 01/12/2026 — Relatório oficial 50/60 e estratégia de confirmação
+Relatório oficial da segunda tentativa: REJECTED 50/60, cinco cenários aprovados (heartbeat, Firefly Audit, cancelamento, despacho imediato e agendado), Pedido Confirmado 0/10. Supabase registra quatro PLC simultâneos às 19:26:50, dois com CFM e dois apenas PLC/CAN. Hipótese principal: cenário específico não confirmado; relatório não identifica UUID do cenário reprovado. Pedido 8260 teve CON antes de CAN posterior. Orientação anterior de confirmar apenas um pedido foi insuficiente. Sem alteração de código.
