@@ -9,3 +9,7 @@ Visão geral (estado e prioridades), Organização (Diretores/IOs existentes), O
 
 ## Implementação
 Inventariar telas, rotas, permissões, estados e fluxos reais antes de alterar. Criar protótipo navegável isolado e validar desktop/mobile com administração e lojas; preservar atalhos, tabelas compactas e requisitos existentes de visualização integral onde viáveis. Migrar por etapas com regressão de compras, estoque, OP, cargas, escalas e vendas; preservar URLs, permissões, dados, regras e integrações. Não alterar painel de homologação durante tentativa. Não criar módulos cognitivos fictícios. Não implantar redesign global antes de validar protótipo. Critérios: menos passos para tarefas frequentes, clareza de contexto, legibilidade, ausência de sobreposição e perda de estado, acessibilidade por teclado, ausência de regressões.
+
+
+## 01/12/2026 — Protótipo visual orgânico
+Referência visual aprovada: marfim, porcelana, areia, cobre, sálvia, grafite; contornos de 1px, ícones lineares, conexões curvas e painel integrado. Protótipo inicial bcd7335; sem dados reais.
