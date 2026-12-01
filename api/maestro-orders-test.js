@@ -17,7 +17,7 @@ module.exports=async function handler(req,res) {
     const [p]=await profile.json()
     if(!p||p.role!=='admin'||p.approved!==true||p.archived_at!==null) return res.status(403).end()
     const merchantId='c641c6cd-d481-4d51-a038-babd4eb74b97'
-    const q=req.query||{},id=q.orderId; if(Object.keys(q).some(k=>!['orderId','action','reason'].includes(k))||(id&&!uuid.test(id))||(req.method==='POST'&&!id))return res.status(400).end(); if(q.action && (!id||id!=='94458076-163c-45ec-bb8e-2d19aa02395a'||!['reasons','cancel'].includes(q.action)|| (q.action==='reasons'?req.method!=='GET':req.method!=='POST')))return res.status(400).end(); if(id){const ev=await fetch(project+'/rest/v1/maestro_orders_test_events?order_id=eq.'+id+'&select=id&limit=1',options);if(!ev.ok||!(await ev.json()).length)return res.status(403).end()}
+    const q=req.query||{},id=q.orderId; if(Object.keys(q).some(k=>!['orderId','action','reason'].includes(k))||(id&&!uuid.test(id))||(req.method==='POST'&&!id))return res.status(400).end(); if(q.action && (!id||id!=='c6526b56-de8a-44f3-8914-c1ccc47f4dc8'||!['reasons','cancel'].includes(q.action)|| (q.action==='reasons'?req.method!=='GET':req.method!=='POST')))return res.status(400).end(); if(id){const ev=await fetch(project+'/rest/v1/maestro_orders_test_events?order_id=eq.'+id+'&select=id&limit=1',options);if(!ev.ok||!(await ev.json()).length)return res.status(403).end()}
     const clientId=process.env.IFOOD_ORDERS_TEST_CLIENT_ID,clientSecret=process.env.IFOOD_ORDERS_TEST_CLIENT_SECRET
     if(!clientId||!clientSecret) return res.status(503).json({etapa:'configuracao'})
     const base='https://merchant-api.ifood.com.br'
