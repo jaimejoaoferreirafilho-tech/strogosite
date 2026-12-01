@@ -92,7 +92,9 @@ module.exports=async function handler(req,res) {
         if(latest?.ok)latestCodes=(await latest.json()).map(e=>e.code)
       }
       const diagnostic=errorCode?(known[errorCode]||errorCode):latestCodes.includes('CAN')?'Pedido já cancelado':latestCodes.includes('CAR')?'Solicitação de cancelamento registrada; verificar eventos':response.status===204?'Nenhuma política de cancelamento disponível':response.status===400?'iFood rejeitou sem código de erro reconhecido; verificar prazo e estado do pedido':null
-      return res.status(response.status===202?200:502).json({etapa:stage,http:response.status,orderId:id,aguardandoEvento:response.status===202,erro:response.status===202?null:diagnostic,codes:latestCodes})
+      const rawMessage=[err?.message,err?.error?.message,err?.errors?.[0]?.message].find(x=>typeof x==='string')
+      const detailMessage=rawMessage&&/^[\p{L}\p{N}\s.,:;_()\[\]'"-]{1,300}$/u.test(rawMessage)&&!/@|token|secret|password|bearer|credential|cpf|authorization/i.test(rawMessage)&&!/[0-9]{5,}/.test(rawMessage)?rawMessage:null
+      return res.status(response.status===202?200:502).json({etapa:stage,http:response.status,orderId:id,aguardandoEvento:response.status===202,erro:response.status===202?null:[diagnostic,detailMessage].filter(Boolean).join(' — '),codes:latestCodes})
     }
     const status=await fetch(base+'/merchant/v1.0/merchants/'+merchantId+'/status',{headers:{Authorization:'Bearer '+t.accessToken},redirect:'error',signal:AbortSignal.timeout(7000)})
     if(!status.ok)return res.status(502).json({etapa:'status',autenticado:true,http:status.status})
