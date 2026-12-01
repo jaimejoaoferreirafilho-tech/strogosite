@@ -255,3 +255,7 @@ Preview d355c1d: logo original assets/logo.png com tratamento monocromático cob
 
 ## Transição de usuários — 01/12/2026
 Preview 0.3 commit 20074d6: navegação operacional por intenção, simulação explícita Administração/Lojas, atalhos para fluxos existentes. Não é autenticação nem controle de acesso; destino mantém permissões atuais. Preview 0.2 READY (3932c66). Próximo: validar visual, links e navegação em browser, inventariar permissões reais, testar piloto antes de migração. Main e dados não alterados.
+
+
+## Entrada Maestro 0.4 — 01/12/2026
+Commit bc4b218: entrada visual requintada, marfim, linhas curvas finas, marca Maestro e logo empresarial; acesso real encaminhado ao portal atual, demonstração sem credenciais, aviso de expediente. Não é login integrado. Validar browser, acessibilidade e autenticação/perfis antes da migração. Main intacta.
