@@ -1,0 +1,11 @@
+# Maestro — direção de design e navegação
+01/12/2026. Diretriz solicitada: orgânico, intuitivo, clean, futurista e visionário sem perder simplicidade. Propostas abaixo ainda sujeitas a validação visual.
+
+## Princípio
+Sofisticação por trás, simplicidade na superfície. Inteligência visível por contexto, evidência e próxima ação, não por efeitos decorativos. Identidade Maestro independente da marca comercial. Paleta inicial proposta: marfim #F7F8F5, branco #FFFFFF, grafite #182521, esmeralda #176B59, sálvia #A7B8AF. Tipografia legível, espaços generosos, ícones consistentes, contraste acessível, movimento discreto e respeitando redução de movimento. Cores semânticas nunca como único indicador.
+
+## Navegação proposta
+Visão geral (estado e prioridades), Organização (Diretores/IOs existentes), Operação (fluxos atuais), Decisões (recomendações e acompanhamento). Cadastros e configurações contextuais. Busca e atalhos quando úteis. Contexto de empresa/unidade e perfil explícito. Não exibir inteligência inexistente como ativa; separar demonstração de dados reais. Revelação progressiva de detalhes, evidências, validade temporal e histórico. Ações principais claras, confirmação proporcional ao risco, reversão quando suportada.
+
+## Implementação
+Inventariar telas, rotas, permissões, estados e fluxos reais antes de alterar. Criar protótipo navegável isolado e validar desktop/mobile com administração e lojas; preservar atalhos, tabelas compactas e requisitos existentes de visualização integral onde viáveis. Migrar por etapas com regressão de compras, estoque, OP, cargas, escalas e vendas; preservar URLs, permissões, dados, regras e integrações. Não alterar painel de homologação durante tentativa. Não criar módulos cognitivos fictícios. Não implantar redesign global antes de validar protótipo. Critérios: menos passos para tarefas frequentes, clareza de contexto, legibilidade, ausência de sobreposição e perda de estado, acessibilidade por teclado, ausência de regressões.
