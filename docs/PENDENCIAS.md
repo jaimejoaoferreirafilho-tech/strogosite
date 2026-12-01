@@ -291,3 +291,7 @@ Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejs
 
 ## Aprovação visual — 01/12/2026
 Evoluir dashboard executivo com indicadores prioritários reais e confiáveis, aprofundamento por painel, validação de navegação e melhorias iterativas. Manter preview isolado até validação; homologação independente.
+
+
+## Identidade da empresa — 01/12/2026
+Preview d355c1d: logo original assets/logo.png com tratamento monocromático cobre via CSS, cabeçalho sticky compartilhado entre ambientes; preservar original e identidade Maestro. Painéis executivos ampliados, sem dados inventados. Validar contraste, transparência da logo, responsividade e navegação em browser; integração real pendente. Main intacta.
