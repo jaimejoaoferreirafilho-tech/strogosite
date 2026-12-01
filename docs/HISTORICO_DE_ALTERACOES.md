@@ -403,3 +403,7 @@ Captura do portal mostra quatro etapas verdes e etapa 5 ativa. Pedido 3821 UUID 
 
 ## 01/12/2026 — Reinício da homologação
 Portal exibiu homologação Cancelado, última etapa Pedido concluído, em captura de 01/12/2026 às 19h23. Usuária relata demora no retorno. Causa formal do cancelamento não confirmada. Quatro etapas anteriores haviam sido concluídas no portal.
+
+
+## 01/12/2026 — Ciclo completo na nova homologação
+Nova sessão: conectividade validada, 8260 confirmado, 8509 cancelado conforme capturas; portal mostra quatro etapas verdes. Supabase comprova para UUID 63580cda-df69-49c6-a6f6-02de57c6c4f1 sequência PLC 19:26:50, CFM 19:28:18, DDCR 19:28:19, RTP 19:30:19, DSP 19:30:42, CON 19:31:03 (Brasília). Captura do painel exibe Concluído para referência 8260. Sem alterações de código.
