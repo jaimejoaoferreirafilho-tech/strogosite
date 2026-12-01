@@ -371,3 +371,7 @@ A captura do teste mostrava descrição preenchida e reason igual a undefined. O
 
 ## 01/12/2026 — Correção complementar do painel de homologação Orders
 Commit `b0e6c2a`: a consulta de eventos do painel passou a filtrar explicitamente o merchant fictício; após o comando o painel mostra o status HTTP do iFood; evento esperado é distinguido de CAN/CON/CARF não correspondente à ação. Código alterado somente na tela `lista-semanal/index.html`. Esta alteração ainda aguarda validação autenticada e confirmação de deploy; não foi efetuado novo POST ao iFood nem alterado pedido ou estoque nesta sessão.
+
+
+## 01/12/2026 — Diagnóstico de cancelamento HTTP 400
+Usuária confirmou que não iniciou cancelamento 4589. Novo teste com motivo 502 retornou HTTP 400 sem detalhe. Commit 01d1778 preserva payload reason string conforme documentação oficial, reconhece códigos de erro inclusive aninhados e relê eventos após rejeição. Não foi executado novo POST nem teste automatizado nesta sessão.
