@@ -267,3 +267,7 @@ Iniciar nova homologação EVENTS/ORDER do maestro-orders. Repetir evidências d
 
 ## 01/12/2026 — Ciclo completo na nova homologação
 Etapa 5 tecnicamente comprovada para referência correta 8260. Usuária orientada a anexar captura e finalizar; aguardar status oficial do portal antes de declarar homologação aprovada. Testes automatizados ainda pendentes; preservar Toqan e bloqueio de baixas automáticas.
+
+
+## 01/12/2026 — Relatório oficial 50/60 e estratégia de confirmação
+Reiniciar homologação após rejeição 50/60. Na etapa 2 confirmar todos os pedidos novos elegíveis conforme instruções do portal e comprovar CFM individual; identificar referências específicas antes de cancelar/despachar. Se falhar novamente, investigar logs e solicitar UUID do cenário ao suporte. Não ativar estoque nem desativar Toqan.
