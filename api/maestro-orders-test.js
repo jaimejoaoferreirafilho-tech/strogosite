@@ -74,7 +74,7 @@ module.exports=async function handler(req,res) {
         if(rows.length&&!reasons.length)return res.status(502).json({etapa:'formato_motivos',campos:Object.keys(rows[0]||{}).slice(0,16)})
         if(action==='reasons')return res.json({orderId:id,reasons})
         if(!reasons.some(x=>x.code===reason))return res.status(409).json({etapa:'motivo_indisponivel'})
-        suffix='/requestCancellation';body={reason};stage='cancelamento'
+        suffix='/requestCancellation';body={cancellationCode:reason};stage='cancelamento'
       }else{
         const command=action||'confirm'
         if(!allowed[command])return res.status(409).json({etapa:'acao_indisponivel',codes})
