@@ -235,3 +235,7 @@ Verificado commit `7255511` publicado na Vercel (READY), com 14 casos simulados 
 
 ## 01/12/2026 — Diagnóstico de cancelamento HTTP 400
 Após publicação de 01d1778, atualizar painel e testar imediatamente pedido fictício novo, registrar número, HTTP e diagnóstico. Se 202, aguardar CAN; se 400, investigar código/estado sem repetição automática. Homologação permanece pendente.
+
+
+## 01/12/2026 — InvalidParameter no pedido 9661
+Obter mensagem detalhada InvalidParameter após deploy b06c2aa em pedido novo; se não esclarecedora, encaminhar evidência ao suporte iFood. Não declarar cancelamento validado sem 202 e CAN correlacionado.
