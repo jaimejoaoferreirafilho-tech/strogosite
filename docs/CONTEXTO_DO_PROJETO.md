@@ -263,3 +263,7 @@ Commit bc4b218: entrada visual requintada, marfim, linhas curvas finas, marca Ma
 
 ## Conforto visual — 01/12/2026
 Usuária aprovou entrada 0.4 e solicitou logo original no lugar da identificação textual e linhas orgânicas em toda navegação. Princípio: trabalho digital pode proporcionar conforto e bem-estar. Commit 5340d66 amplia logo original já presente em login/cabeçalho e adiciona SVG ambiental fixo, estático, discreto, sem interceptar cliques, com painéis opacos e ocultação na impressão. Aplicado apenas ao preview; validar visual e contraste no navegador antes de estender às telas operacionais reais. Main e dados intactos.
+
+
+## Logomarca vetorial oficial Maestro — 01/12/2026
+Usuária aprovou SVG original adaptado em cobre #94694F. Arquivo maestro-preview/logo-casa-maestro.svg (2699c2c), aplicado na entrada e cabeçalho compartilhado de todos os ambientes (5f3644b), sem filtro CSS. Preservar geometria e proporções; usar este ativo em materiais futuros do Maestro. Não substituir marca institucional fora do Maestro. Validação visual em navegador pendente; main intacta.
