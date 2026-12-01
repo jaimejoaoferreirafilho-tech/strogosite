@@ -243,3 +243,7 @@ Diretriz aprovada: organicidade, linhas finas, tons naturais e visão integrada.
 
 ## Preview Vercel
 Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejsg-jaimejoaoferreirafilho-4583s-projects.vercel.app/maestro-preview/ . Validação visual e navegação em navegador pendentes; sem promoção à produção.
+
+
+## Aprovação visual — 01/12/2026
+Usuária aprovou visual do preview 0.1: delicado, profissional, transmite confiança e simplicidade. Evolução iterativa por navegação real; página inicial deve reunir informações prioritárias mais ricas sem poluição.
