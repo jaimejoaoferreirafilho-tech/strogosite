@@ -13,3 +13,7 @@ Inventariar telas, rotas, permissões, estados e fluxos reais antes de alterar. 
 
 ## 01/12/2026 — Protótipo visual orgânico
 Referência visual aprovada: marfim, porcelana, areia, cobre, sálvia, grafite; contornos de 1px, ícones lineares, conexões curvas e painel integrado. Protótipo inicial bcd7335; sem dados reais.
+
+
+## Aprovação visual — 01/12/2026
+Identidade visual 0.1 aprovada pela usuária. Preservar delicadeza, profissionalismo, confiança, simplicidade, organicidade e linhas finas. Aumentar densidade informacional útil da primeira página sem poluição; aperfeiçoar diariamente conforme uso real. Painéis comercial, financeiro, produção, abastecimento, logística, pessoas, organização cognitiva e decisões são proposta incremental, não módulos ativos.
