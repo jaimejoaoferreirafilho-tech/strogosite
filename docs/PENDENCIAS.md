@@ -239,3 +239,7 @@ Após publicação de 01d1778, atualizar painel e testar imediatamente pedido fi
 
 ## 01/12/2026 — InvalidParameter no pedido 9661
 Obter mensagem detalhada InvalidParameter após deploy b06c2aa em pedido novo; se não esclarecedora, encaminhar evidência ao suporte iFood. Não declarar cancelamento validado sem 202 e CAN correlacionado.
+
+
+## 01/12/2026 — Campo cancellationCode exigido pela API real
+Retestar pedido fictício ativo após publicação da correção cancellationCode. Registrar HTTP 202 e CAN do mesmo pedido; ainda não comprovados. Não repetir alteração de payload sem evidência.
