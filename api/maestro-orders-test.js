@@ -1,0 +1,34 @@
+const {uuid}=require('../lib/maestro.cjs')
+const project='https://xbpzjvxocnnqefajsnto.supabase.co'
+const apikey='sb_publishable_PDAhCRKVtK1gZ0SItLyeMA_R-q6D9vt'
+module.exports=async function handler(req,res) {
+  res.setHeader('Cache-Control','private, no-store')
+  if(req.method!=='GET') return res.status(405).end()
+  const authorization=req.headers.authorization
+  if(!/^Bearer [\w.-]+$/.test(authorization||'')) return res.status(401).end()
+  try {
+    const options={headers:{authorization,apikey},redirect:'error',signal:AbortSignal.timeout(6000)}
+    const auth=await fetch(project+'/auth/v1/user',options)
+    if(!auth.ok) return res.status(auth.status>=500?503:401).end()
+    const user=await auth.json()
+    if(!uuid.test(user.id)) return res.status(401).end()
+    const profile=await fetch(project+'/rest/v1/profiles?id=eq.'+user.id+'&select=role,approved,archived_at',options)
+    if(!profile.ok) return res.status(503).end()
+    const [p]=await profile.json()
+    if(!p||p.role!=='admin'||p.approved!==true||p.archived_at!==null) return res.status(403).end()
+    const merchantId='c641c6cd-d481-4d51-a038-babd4eb74b97'
+    if(Object.keys(req.query||{}).length) return res.status(400).end()
+    const clientId=process.env.IFOOD_ORDERS_TEST_CLIENT_ID,clientSecret=process.env.IFOOD_ORDERS_TEST_CLIENT_SECRET
+    if(!clientId||!clientSecret) return res.status(503).json({etapa:'configuracao'})
+    const base='https://merchant-api.ifood.com.br'
+    const token=await fetch(base+'/authentication/v1.0/oauth/token',{method:'POST',body:new URLSearchParams({grantType:'client_credentials',clientId,clientSecret}),redirect:'error',signal:AbortSignal.timeout(7000)})
+    if(!token.ok)return res.status(502).json({etapa:'autenticacao',http:token.status})
+    const t=await token.json()
+    if(typeof t.accessToken!=='string'||!t.accessToken)return res.status(502).json({etapa:'token'})
+    const status=await fetch(base+'/merchant/v1.0/merchants/'+merchantId+'/status',{headers:{Authorization:'Bearer '+t.accessToken},redirect:'error',signal:AbortSignal.timeout(7000)})
+    if(!status.ok)return res.status(502).json({etapa:'status',autenticado:true,http:status.status})
+    const rows=await status.json()
+    if(!Array.isArray(rows)||!rows.length)return res.status(502).json({etapa:'formato_status',autenticado:true})
+    return res.json({ambiente:'TESTE',merchantId,autenticado:true,consultadoEm:new Date().toISOString(),status:rows.map(r=>({operation:r.operation,salesChannel:r.salesChannel,available:r.available,state:r.state,validations:(Array.isArray(r.validations)?r.validations:[]).map(v=>({code:v.code,state:v.state}))}))})
+  }catch(e){return res.status(502).json({etapa:'servico'})}
+}
