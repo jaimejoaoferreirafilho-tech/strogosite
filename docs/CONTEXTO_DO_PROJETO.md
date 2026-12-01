@@ -259,3 +259,7 @@ Preview 0.3 commit 20074d6: navegação operacional por intenção, simulação 
 
 ## Entrada Maestro 0.4 — 01/12/2026
 Commit bc4b218: entrada visual requintada, marfim, linhas curvas finas, marca Maestro e logo empresarial; acesso real encaminhado ao portal atual, demonstração sem credenciais, aviso de expediente. Não é login integrado. Validar browser, acessibilidade e autenticação/perfis antes da migração. Main intacta.
+
+
+## Conforto visual — 01/12/2026
+Usuária aprovou entrada 0.4 e solicitou logo original no lugar da identificação textual e linhas orgânicas em toda navegação. Princípio: trabalho digital pode proporcionar conforto e bem-estar. Commit 5340d66 amplia logo original já presente em login/cabeçalho e adiciona SVG ambiental fixo, estático, discreto, sem interceptar cliques, com painéis opacos e ocultação na impressão. Aplicado apenas ao preview; validar visual e contraste no navegador antes de estender às telas operacionais reais. Main e dados intactos.
