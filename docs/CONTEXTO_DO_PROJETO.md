@@ -247,3 +247,7 @@ Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejs
 
 ## Aprovação visual — 01/12/2026
 Usuária aprovou visual do preview 0.1: delicado, profissional, transmite confiança e simplicidade. Evolução iterativa por navegação real; página inicial deve reunir informações prioritárias mais ricas sem poluição.
+
+
+## Identidade da empresa — 01/12/2026
+Preview d355c1d: logo original assets/logo.png com tratamento monocromático cobre via CSS, cabeçalho sticky compartilhado entre ambientes; preservar original e identidade Maestro. Painéis executivos ampliados, sem dados inventados. Validar contraste, transparência da logo, responsividade e navegação em browser; integração real pendente. Main intacta.
