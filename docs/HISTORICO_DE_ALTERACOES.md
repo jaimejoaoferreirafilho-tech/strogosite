@@ -451,3 +451,7 @@ Usuária aprovou entrada 0.4 e solicitou logo original no lugar da identificaç�
 
 ## Logomarca vetorial oficial Maestro — 01/12/2026
 Usuária aprovou SVG original adaptado em cobre #94694F. Arquivo maestro-preview/logo-casa-maestro.svg (2699c2c), aplicado na entrada e cabeçalho compartilhado de todos os ambientes (5f3644b), sem filtro CSS. Preservar geometria e proporções; usar este ativo em materiais futuros do Maestro. Não substituir marca institucional fora do Maestro. Validação visual em navegador pendente; main intacta.
+
+
+## Revisão cromática da logomarca — 01/12/2026
+Por solicitação da usuária, substituir cobre da logomarca empresarial pelo grafite orgânico #303832 (commit 9e2aaa6). Esta diretriz substitui a anterior exclusivamente para a logomarca; linhas e demais elementos em cobre permanecem. SVG compartilhado entre login e navegação; validação visual pendente. Main intacta.
