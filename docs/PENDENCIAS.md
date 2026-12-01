@@ -283,3 +283,7 @@ Inventariar interface atual e prototipar navegação isolada para validação an
 
 ## 01/12/2026 — Protótipo visual orgânico
 Validar protótipo maestro-preview/index.html na branch design/maestro-preview em desktop/mobile e revisar navegação antes de integrar indicadores ou mesclar. Preservar homologação.
+
+
+## Preview Vercel
+Publicação experimental READY, commit 047969a, URL https://strogosite-qqbyjejsg-jaimejoaoferreirafilho-4583s-projects.vercel.app/maestro-preview/ . Validação visual e navegação em navegador pendentes; sem promoção à produção.
