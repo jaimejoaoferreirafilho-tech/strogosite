@@ -255,3 +255,7 @@ Pronto para retirada validado na prática. Próximo: atualizar lista, despachar 
 
 ## 01/12/2026 — Despacho validado
 Despacho validado na prática. Próximo passo: conferir roteiro e status de homologação no portal iFood Developer, identificar etapas restantes e acompanhar CON quando aplicável. Não declarar homologação integral aprovada antes do portal. Reexecutar testes automatizados pendentes.
+
+
+## 01/12/2026 — Etapa final do portal iFood
+Etapa 5 bloqueada pelo pedido de referência 3821 cancelado. Solicitar novo pedido de referência/reinício apenas da etapa se disponível no portal; confirmar e seguir fluxo exigido antes de expiração. Se não houver opção, suporte iFood. Enviar captura de Concluído somente para referência correta.
