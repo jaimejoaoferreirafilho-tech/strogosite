@@ -366,3 +366,6 @@ Diretriz: priorizar uma única tela por contexto, cliques e substituição de co
 
 
 02/12/2026 — e6de517: painel orgânico único, indicadores textuais nas ramificações, sem cartões redundantes; filtros unidade e Hoje/Ontem/Semana atual/Semana passada/Mês atual/Mês passado/Acumulado Ano/Personalizado, semana segunda-domingo, períodos correntes até hoje. Transições 1,15–1,4s com desaceleração. Valores reais e filtros de consulta pendentes; sintaxe JS validada, navegador pendente. Produção intacta.
+
+
+02/12/2026 — 33f4f9d: atalhos orgânicos para módulos existentes autenticados, sem alterar permissões, correção CSS de estados hidden. Atalhos levam ao módulo geral, não necessariamente à subseção. Preview sem dados reais; teste autenticado e publicação oficial pendentes. Não promover branch antiga sobre main.
