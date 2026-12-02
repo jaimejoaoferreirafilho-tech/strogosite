@@ -347,3 +347,7 @@ Decisão da usuária: Operacional e Liderança acessam Maestro exclusivamente na
 
 ## 02/12/2026 — Galeria de identidade individual
 Commit cc3ee1e: ramificações Pessoas abrem painel interativo com quatro identidades fictícias, avatares de iniciais, seleção individual, explicação de autenticação futura, retorno e foco. Sem coleta de senhas, fotos ou dados reais. Próximo: recuperar gestor definitivo, implementar autorização de dispositivo e pessoa em ambiente isolado, integrar dados e validar navegador. Main intacta.
+
+
+## 02/12/2026 — HOMOLOGAÇÃO OFICIAL APROVADA — Maestro Orders
+Evidência: relatório oficial iFood Developer Portal fornecido pela administração (report (3).pdf, 2 páginas), app maestro-orders, protocolo WEBHOOK, merchant fictício c641c6cd-d481-4d51-a038-babd4eb74b97, status CONCLUDED, 60/60 (100%), seis cenários aprovados: heartbeat Firefly, eventos Firefly Audit, pedido confirmado, cancelado, despachado imediato e agendado. Cada cenário 10/10. Substitui pendência de homologação e rejeição anterior 50/60. Não comprova autorização das oito lojas reais no app PDV nem resiliência ou operação produtiva. Próximo: verificar permissões e autorização de merchants, arquitetura de ingestão sem interferência no PDV atual, testar reconexão, duplicidade/reprocessamento e atrasos, comparar itens/adicionais/cancelamentos com Toqan. Preservar Toqan e bloquear baixas automáticas até validação. Nenhuma alteração de integração ou dados nesta etapa.
