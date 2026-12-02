@@ -331,3 +331,7 @@ Diretriz da usuária: visão integral rica em indicadores cruciais, ramificaçõ
 
 ## 02/12/2026 — Três perspectivas de acesso
 Commit ffc7292: simulação Administração, Liderança e Operacional na visão orgânica. Liderança: OPs; Operacional: contagem, recebimentos, OP conforme autorização, carga somente JOI. Administração mantém visão integral, sem contagem semanal. Sem dados reais ou alteração de autorização. Simplicidade extrema, linguagem de ação, alvos amplos, transições discretas. Antes de migração validar perfil/unidade e RLS efetivos, restringir carga JOI no perfil real, testar navegador e remover seletor demonstrativo da produção.
+
+
+## 02/12/2026 — Liderança e identidade individual
+Decisão da usuária: Liderança herda todas as visualizações Operacionais e acrescenta criação de OP, consulta da escala da equipe e dos intermitentes para delegação. Cada funcionário terá usuário individual e acesso à própria escala. Restringir equipe/unidade conforme autorização; não conceder edição de escalas ou convocação de intermitentes implicitamente. Administração mantém regras próprias. Maestro deverá evoluir de sugestão de OP para criação autônoma após validação de conhecimento, regras, estoque e controles de autorização; não ativar automação agora. Commit f71bb8b atualiza ramificações demonstrativas. Pendentes integração do gestor HTML definitivo, vínculo seguro funcionário/usuário, RLS, testes de autorização e navegador. Main e dados intactos.
