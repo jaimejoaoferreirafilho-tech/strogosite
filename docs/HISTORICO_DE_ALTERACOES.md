@@ -423,3 +423,7 @@ Registrada proposta de identidade visual e navegação Maestro; sem alterações
 
 ## 02/12/2026 — Novo ciclo de homologação
 Commit 70644c9: painel exclui os 44 UUIDs fictícios anteriores e filtra eventos recebidos desde 11:41:09.991115 UTC. Histórico preservado; eventos tardios dos pedidos antigos não reaparecem. Nenhuma alteração em estoque, Toqan ou pedidos reais. Validar painel após publicação e iniciar novos pedidos.
+
+
+## 02/12/2026 — HOMOLOGAÇÃO OFICIAL APROVADA — Maestro Orders
+Evidência: relatório oficial iFood Developer Portal fornecido pela administração (report (3).pdf, 2 páginas), app maestro-orders, protocolo WEBHOOK, merchant fictício c641c6cd-d481-4d51-a038-babd4eb74b97, status CONCLUDED, 60/60 (100%), seis cenários aprovados: heartbeat Firefly, eventos Firefly Audit, pedido confirmado, cancelado, despachado imediato e agendado. Cada cenário 10/10. Substitui pendência de homologação e rejeição anterior 50/60. Não comprova autorização das oito lojas reais no app PDV nem resiliência ou operação produtiva. Próximo: verificar permissões e autorização de merchants, arquitetura de ingestão sem interferência no PDV atual, testar reconexão, duplicidade/reprocessamento e atrasos, comparar itens/adicionais/cancelamentos com Toqan. Preservar Toqan e bloquear baixas automáticas até validação. Nenhuma alteração de integração ou dados nesta etapa.
