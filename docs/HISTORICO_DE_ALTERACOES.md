@@ -509,3 +509,6 @@ Diretriz: priorizar uma única tela por contexto, cliques e substituição de co
 
 
 02/12/2026 — 33f4f9d: atalhos orgânicos para módulos existentes autenticados, sem alterar permissões, correção CSS de estados hidden. Atalhos levam ao módulo geral, não necessariamente à subseção. Preview sem dados reais; teste autenticado e publicação oficial pendentes. Não promover branch antiga sobre main.
+
+
+- 02/12/2026 — Identidade Maestro: símbolo vetorial reconstruído a partir da primeira proposta verde/cobre, aplicado em index e operacao do preview (ee13260, f962927). Última proposta rejeitada não deve ser reutilizada. Fidelidade visual e publicação a validar; marca Casa preservada.
