@@ -271,3 +271,7 @@ Usuária aprovou SVG original adaptado em cobre #94694F. Arquivo maestro-preview
 
 ## Revisão cromática da logomarca — 01/12/2026
 Por solicitação da usuária, substituir cobre da logomarca empresarial pelo grafite orgânico #303832 (commit 9e2aaa6). Esta diretriz substitui a anterior exclusivamente para a logomarca; linhas e demais elementos em cobre permanecem. SVG compartilhado entre login e navegação; validação visual pendente. Main intacta.
+
+
+## Navegação 0.8 — 01/12/2026
+Commit def77a5: rótulos visíveis junto aos ícones, identificação do ambiente no cabeçalho, retorno à entrada, foco de teclado no retorno, rolagem ao topo na troca de seção e navegação móvel fixa. Preservados SVG grafite, linhas orgânicas, links e simulação de perfis. Sem alterações em autenticação, banco, integrações ou produção. Testes de navegador e responsividade pendentes antes de migração.
