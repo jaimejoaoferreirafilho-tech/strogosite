@@ -419,3 +419,7 @@ Recebido dossiê de continuidade original; criada síntese de integração docs/
 
 ## 01/12/2026 — Arquitetura visual
 Registrada proposta de identidade visual e navegação Maestro; sem alterações operacionais.
+
+
+## 02/12/2026 — Novo ciclo de homologação
+Commit 70644c9: painel exclui os 44 UUIDs fictícios anteriores e filtra eventos recebidos desde 11:41:09.991115 UTC. Histórico preservado; eventos tardios dos pedidos antigos não reaparecem. Nenhuma alteração em estoque, Toqan ou pedidos reais. Validar painel após publicação e iniciar novos pedidos.
