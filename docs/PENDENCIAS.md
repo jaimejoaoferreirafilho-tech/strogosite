@@ -319,3 +319,7 @@ Por solicitação da usuária, substituir cobre da logomarca empresarial pelo gr
 
 ## Navegação 0.8 — 01/12/2026
 Commit def77a5: rótulos visíveis junto aos ícones, identificação do ambiente no cabeçalho, retorno à entrada, foco de teclado no retorno, rolagem ao topo na troca de seção e navegação móvel fixa. Preservados SVG grafite, linhas orgânicas, links e simulação de perfis. Sem alterações em autenticação, banco, integrações ou produção. Testes de navegador e responsividade pendentes antes de migração.
+
+
+## 02/12/2026 — Navegação operacional integrada
+Commits 26bb32b e b39fca7: página experimental maestro-preview/operacao.html agrupa atalhos existentes de abastecimento, produção e pessoas, com identidade aprovada. Não altera telas reais nem autenticação. Próximo passo: aplicar tema visual às páginas operacionais em cópia atualizada de main, validar navegação e permissões antes de migrar. Portal iFood indisponível segundo usuária; API TEST conectada.
