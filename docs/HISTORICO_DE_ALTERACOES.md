@@ -463,3 +463,7 @@ Commit def77a5: rótulos visíveis junto aos ícones, identificação do ambient
 
 ## 02/12/2026 — Navegação operacional integrada
 Commits 26bb32b e b39fca7: página experimental maestro-preview/operacao.html agrupa atalhos existentes de abastecimento, produção e pessoas, com identidade aprovada. Não altera telas reais nem autenticação. Próximo passo: aplicar tema visual às páginas operacionais em cópia atualizada de main, validar navegação e permissões antes de migrar. Portal iFood indisponível segundo usuária; API TEST conectada.
+
+
+## 02/12/2026 — Navegação administrativa orgânica
+Diretriz da usuária: visão integral rica em indicadores cruciais, ramificações tipo árvore em vez de listas sequenciais, transições suaves com rastro orgânico e Pessoas incluindo gestor de escalas HTML existente. Commit f0d47ac prototipa seis áreas e ramificações animadas, respeitando redução de movimento; folhas conceituais, sem dados reais. Biblioteca retornou múltiplas versões do gestor (incluindo v15); confirmar versão final e persistência antes de integrar. Validar navegador, manter main e operação intactas.
