@@ -315,3 +315,7 @@ Captura do Portal Developer fornecida pela administração confirma Maestro Orde
 
 ## 02/12/2026 — Panorama executivo ampliado
 Commit df56eb5: oito cartões administrativos clicáveis conectados à árvore orgânica, seletor demonstrativo de unidade, valores indisponíveis explícitos. Sintaxe JS validada por compilação; teste navegador pendente. Nenhuma consulta real, alteração de acesso ou integração iFood. Próximo: integrar Analytics existente com autorização administrativa e validar demais fontes; recuperar gestor de escalas. Maestro Orders continua em revisão.
+
+
+## 02/12/2026 — Regra de navegação sem rolagem
+Diretriz: priorizar uma única tela por contexto, cliques e substituição de conteúdo, sem rolagem horizontal ou vertical sempre que possível. Commit df3d135: panorama em duas colunas (indicadores e árvore), detalhes Pessoas substituem árvore, prioridades e operação por atalhos, cabeçalho e menu preservados. Layout desktop dimensionado para viewport >=900x620; fallback responsivo com rolagem em telas menores para evitar conteúdo inacessível. Sintaxe JS validada; verificar dimensões reais, zoom e interações em navegador. Sem alterações em produção.
