@@ -372,3 +372,6 @@ Diretriz: priorizar uma única tela por contexto, cliques e substituição de co
 
 
 - 02/12/2026 — Identidade Maestro: símbolo vetorial reconstruído a partir da primeira proposta verde/cobre, aplicado em index e operacao do preview (ee13260, f962927). Última proposta rejeitada não deve ser reutilizada. Fidelidade visual e publicação a validar; marca Casa preservada.
+
+
+02/12/2026 — 8369cc8: período/unidade persistem visualmente ao navegar na árvore; painel Pessoas substitui mapa e retorno restaura visão integral; foco visível e contraste dos rótulos. Sintaxe JS compilada com sucesso. Teste navegador pendente. Agrupar mudanças sem solicitar deploy enquanto limite diário Vercel estiver esgotado. Main intacta; sem dados reais.
