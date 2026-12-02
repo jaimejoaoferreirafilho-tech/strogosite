@@ -235,3 +235,7 @@ A visão original de Organização Cognitiva passa a orientar a evolução do Ma
 
 ## 01/12/2026 — Arquitetura visual
 Nova diretriz de experiência: orgânica, intuitiva, clean e futurista; consultar docs/MAESTRO_DESIGN_E_NAVEGACAO.md.
+
+
+## 02/12/2026 — Novo ciclo de homologação
+Commit 70644c9: painel exclui os 44 UUIDs fictícios anteriores e filtra eventos recebidos desde 11:41:09.991115 UTC. Histórico preservado; eventos tardios dos pedidos antigos não reaparecem. Nenhuma alteração em estoque, Toqan ou pedidos reais. Validar painel após publicação e iniciar novos pedidos.
