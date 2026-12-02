@@ -517,4 +517,8 @@ Diretriz: priorizar uma única tela por contexto, cliques e substituição de co
 02/12/2026 — 8369cc8: período/unidade persistem visualmente ao navegar na árvore; painel Pessoas substitui mapa e retorno restaura visão integral; foco visível e contraste dos rótulos. Sintaxe JS compilada com sucesso. Teste navegador pendente. Agrupar mudanças sem solicitar deploy enquanto limite diário Vercel estiver esgotado. Main intacta; sem dados reais.
 
 
-02/12/2026 — CLE: regras proprietárias e arquitetura propostas em docs/MAESTRO_CLE.md. Metas R$10/pedido, 18% GMV Produto, TKTM R$60, frete grátis até 3 km. Integrações de custo Sob Demanda e consumo VOA a verificar; sem ativação ou dados fictícios em produção.
+02/12/2026 — CLE: regras proprietárias e arquitetura propostas em docs/MAESTRO_CLE.md. Metas R$10/pedido, 18% GMV Produto, TKTM de referência econômica R$60 (não é meta), frete grátis até 3 km. Integrações de custo Sob Demanda e consumo VOA a verificar; sem ativação ou dados fictícios em produção.
+
+
+## 02/12/2026 — Correção da premissa econômica do TKTM
+R$60 não é meta nem piso operacional de TKTM: é a referência histórica de viabilidade da precificação, que incorpora a capacidade de absorver R$10 de CLE por pedido considerando um conjunto de vendas. TKTM atual já supera R$60; buscar evolução contínua e meta superior a definir pela administração, sem inventar valor. Avaliar CLE médio <= R$10 e CLE/GMV Produto <=18% no agregado por período/unidade/marca; pedidos de maior ticket ou menor CLE compensam outros. Não bloquear, penalizar ou classificar pedido individual como inviável apenas por superar R$10 ou ficar abaixo de R$60. Preservar política comercial de frete grátis até 3 km. Esta correção prevalece sobre qualquer registro anterior que trate R$60 como meta.
