@@ -331,3 +331,6 @@ Diretriz: priorizar uma única tela por contexto, cliques e substituição de co
 
 
 02/12/2026 — 8369cc8: período/unidade persistem visualmente ao navegar na árvore; painel Pessoas substitui mapa e retorno restaura visão integral; foco visível e contraste dos rótulos. Sintaxe JS compilada com sucesso. Teste navegador pendente. Agrupar mudanças sem solicitar deploy enquanto limite diário Vercel estiver esgotado. Main intacta; sem dados reais.
+
+
+02/12/2026 — CLE: regras proprietárias e arquitetura propostas em docs/MAESTRO_CLE.md. Metas R$10/pedido, 18% GMV Produto, TKTM R$60, frete grátis até 3 km. Integrações de custo Sob Demanda e consumo VOA a verificar; sem ativação ou dados fictícios em produção.
