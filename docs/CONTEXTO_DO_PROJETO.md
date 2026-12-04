@@ -270,3 +270,6 @@ Supabase: migrations maestro_commercial_storage e maestro_commercial_atomic_save
 
 
 04/12/2026: RPC maestro_pending_commercial_orders aplicada no Supabase, lote de 25 pedidos distintos verificado, acesso exclusivo servidor. Consumidor lib/maestro-commercial-recovery.cjs usa leitor injetado, verifica identidade loja/pedido, grava projeção comercial e interrompe lote em 401/403/429 upstream. Não conectado a credenciais reais, não agendado, testes JS pendentes. Falhas permanecem pendentes; política de backoff e prevenção de starvation ainda necessárias.
+
+
+04/12/2026: inspeção da Edge Function maestro-orders-read-diagnostic v3 confirmou nomes das variáveis IFOOD_ORDERS_PRODUCTION_CLIENT_ID e IFOOD_ORDERS_PRODUCTION_CLIENT_SECRET, sem leitura dos valores. Diagnóstico usa GET de detalhes para oito lojas e admite opções aninhadas. Projeção comercial agora percorre opções recursivamente com limite de profundidade; armazenamento ainda plano, sem semântica de multiplicadores validada. Não executar baixas até validar hierarquia e quantidades. Diagnóstico produtivo ainda não invocado nesta etapa.
