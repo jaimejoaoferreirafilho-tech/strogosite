@@ -286,3 +286,6 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 
 04/12/2026: Edge Function maestro-commercial-recovery v1 publicada ACTIVE com verify_jwt=true e autorização service role adicional. Lotes de 5, OAuth Orders produção, GET detalhes, validação identidade, projeção sem dados pessoais e RPC atômica. Código arquivado no repositório. Não invocada nem agendada; validar credenciais, campos reais, códigos ausentes, hierarquia e quantidades, cobertura e retentativas antes de ativar estoque. Webhook existente intacto.
+
+
+04/12/2026: gargalo inicial de leitura resolvido. Edge Function recovery v3 usa segredo exclusivo MAESTRO_CRON_SECRET em Edge Secrets e Vault, autenticação própria (verify_jwt=false), comparação sem saída antecipada por caractere. pg_cron e pg_net instalados. Teste request 1 HTTP 200, 5 pedidos reais salvos, zero falhas, 16 linhas, R$248,63 brutos, uma loja. Cron job 1 ativo a cada minuto, lote 5. Execuções recorrentes ainda não verificadas; validar oito lojas, cobertura, retentativas, códigos ausentes, hierarquia/multiplicadores, atualização de detalhes e estoque. Nenhuma baixa ou mutação iFood. Não registrar segredo.

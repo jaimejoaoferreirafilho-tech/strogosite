@@ -3,7 +3,7 @@ const reply=(status:number,data:unknown)=>Response.json(data,{status,headers:{"C
 const k=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY"),url=Deno.env.get("SUPABASE_URL");
 if(!k||!url)return reply(503,{stage:"database_config"});
 if(req.method!=="POST")return reply(405,{stage:"method"});
-if(req.headers.get("Authorization")!=="Bearer "+k)return reply(403,{stage:"auth"});
+const secret=Deno.env.get("MAESTRO_CRON_SECRET");const supplied=req.headers.get("x-maestro-cron-secret")??"";if(!secret||secret.length<64||supplied.length!==secret.length)return reply(403,{stage:"auth"});let diff=0;for(let i=0;i<secret.length;i++)diff|=secret.charCodeAt(i)^supplied.charCodeAt(i);if(diff!==0)return reply(403,{stage:"auth"});
 const clientId=Deno.env.get("IFOOD_ORDERS_PRODUCTION_CLIENT_ID"),clientSecret=Deno.env.get("IFOOD_ORDERS_PRODUCTION_CLIENT_SECRET");
 if(!clientId||!clientSecret)return reply(503,{stage:"orders_config"});
 const base="https://merchant-api.ifood.com.br";
