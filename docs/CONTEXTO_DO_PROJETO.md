@@ -247,3 +247,7 @@ Evidência: relatório oficial iFood Developer Portal fornecido pela administra�
 
 ## 02/12/2026 — Correção de status: aplicativo EM REVISÃO
 Captura do Portal Developer fornecida pela administração confirma Maestro Orders com status Em revisão. CONCLUDED e 60/60 referem-se à conclusão dos testes técnicos, não à aprovação definitiva do aplicativo. Esta correção prevalece sobre qualquer declaração anterior de homologação oficial aprovada. Aguardar liberação formal antes de autorizar lojas reais ou ativar integração produtiva. Toqan e bloqueio de baixas automáticas preservados.
+
+
+## 04/12/2026 — Consolidação seletiva da interface Maestro
+Importação isolada dos quatro arquivos maestro-preview da branch visual para main, sem substituir módulos operacionais. Atalhos existentes preservam autenticação dos módulos de destino; indicadores e perfis demonstrativos não são integração real. Favicon provisório usa símbolo existente, não a referência oficial ainda pendente. Validação em navegador, logo oficial, ramificações afiladas, integração autenticada e pacote be4bb71 pendentes. Não alterar Supabase ou iFood nesta etapa.
