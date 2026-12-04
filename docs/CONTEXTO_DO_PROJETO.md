@@ -251,3 +251,7 @@ Captura do Portal Developer fornecida pela administração confirma Maestro Orde
 
 ## 04/12/2026 — Consolidação seletiva da interface Maestro
 Importação isolada dos quatro arquivos maestro-preview da branch visual para main, sem substituir módulos operacionais. Atalhos existentes preservam autenticação dos módulos de destino; indicadores e perfis demonstrativos não são integração real. Favicon provisório usa símbolo existente, não a referência oficial ainda pendente. Validação em navegador, logo oficial, ramificações afiladas, integração autenticada e pacote be4bb71 pendentes. Não alterar Supabase ou iFood nesta etapa.
+
+
+## 04/12/2026 — Orders exclusivamente informacional
+Diretriz aprovada pela administração: Orders/Events em produção somente para leitura de pedidos, eventos, valores comerciais, itens e adicionais, faturamento por loja/marca/rede em tempo real e controle de estoque. Proibido ao Maestro aceitar, recusar, cancelar, despachar ou alterar pedidos reais. Analytics é fonte histórica e de conciliação. Ingestão idempotente por identificadores de pedido/evento, estados fora de ordem e cancelamentos; minimizar dados por lista permitida, sem dados pessoais de clientes. Separar vendas confirmadas, concluídas e canceladas; não somar estados do mesmo pedido. Estoque inicialmente em modo sombra, sem baixa automática até validar códigos, fichas, quantidades, cancelamentos e conciliação com Toqan. Preservar Toqan. Reativação Orders ticket 37100606 pendente de confirmação. Não confundir especificação com implementação.
