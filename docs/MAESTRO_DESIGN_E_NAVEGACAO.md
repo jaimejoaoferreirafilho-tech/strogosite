@@ -23,3 +23,5 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 
 04/12/2026 — Refinamento para próxima publicação: símbolo na mesma cor da palavra maestro, traços ligeiramente mais espessos sem alterar geometria oficial; continuidade natural entre símbolo e linhas orgânicas de navegação. Logomarca completa com maior destaque na abertura; dentro do sistema, somente símbolo no canto superior esquerdo e uma única logomarca completa estática no canto inferior direito, sem sobreposição nem rolagem. Preservar favicon preto conforme decisão anterior. Validar vetor oficial e contraste antes da publicação.
+
+04/12/2026 — Aplicar espessamento proporcional dos traços do símbolo em TODAS as ocorrências: favicon preto, símbolo isolado, diagramas, navegação e logomarca completa. Preservar geometria e proporções oficiais. Símbolo e palavra maestro na mesma cor verde-escura, exceto favicon preto; ponto final da logomarca em cobre, referência #BE7B58. Agrupar na próxima publicação funcional.
