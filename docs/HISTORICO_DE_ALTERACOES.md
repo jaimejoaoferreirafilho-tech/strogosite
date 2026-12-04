@@ -473,3 +473,6 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 
 04/12/2026: gargalo inicial de leitura resolvido. Edge Function recovery v3 usa segredo exclusivo MAESTRO_CRON_SECRET em Edge Secrets e Vault, autenticação própria (verify_jwt=false), comparação sem saída antecipada por caractere. pg_cron e pg_net instalados. Teste request 1 HTTP 200, 5 pedidos reais salvos, zero falhas, 16 linhas, R$248,63 brutos, uma loja. Cron job 1 ativo a cada minuto, lote 5. Execuções recorrentes ainda não verificadas; validar oito lojas, cobertura, retentativas, códigos ausentes, hierarquia/multiplicadores, atualização de detalhes e estoque. Nenhuma baixa ou mutação iFood. Não registrar segredo.
+
+
+04/12/2026: RPC maestro_admin_live_summary com autorização admin criada no Supabase; preview integra consulta via sessão existente, atualização 60s, rede e quatro cidades simultâneas, números finos e linhas orgânicas. Cobertura diária, validação de sessão real, layout sem rolagem, vetor oficial e deploy ainda pendentes. 230 pedidos em oito lojas confirmados antes da alteração.
