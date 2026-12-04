@@ -317,3 +317,7 @@ Supabase: migrations maestro_commercial_storage e maestro_commercial_atomic_save
 
 
 04/12/2026: inspeção da Edge Function maestro-orders-read-diagnostic v3 confirmou nomes das variáveis IFOOD_ORDERS_PRODUCTION_CLIENT_ID e IFOOD_ORDERS_PRODUCTION_CLIENT_SECRET, sem leitura dos valores. Diagnóstico usa GET de detalhes para oito lojas e admite opções aninhadas. Projeção comercial agora percorre opções recursivamente com limite de profundidade; armazenamento ainda plano, sem semântica de multiplicadores validada. Não executar baixas até validar hierarquia e quantidades. Diagnóstico produtivo ainda não invocado nesta etapa.
+
+
+## 04/12/2026 — Diretriz visual permanente: visão viva da rede
+Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indicadores essenciais. Rede e quatro cidades simultaneamente visíveis, conectadas organicamente, com valores comerciais em tempo real, pedidos e ticket médio; distinguir dados indisponíveis de zero. Preservar identidade oficial e composição existente, sem dashboard convencional de cartões. Linhas assimétricas, afiladas, movimento suave e orgânico, transições contínuas sem saltos; respeitar preferência de movimento reduzido. Cliques reservados à navegação entre módulos e consultas de períodos; filtros de período nos detalhamentos. Atualizações sem deslocar layout. Validar dimensões de tela e legibilidade. RPC maestro_commercial_summary criada no Supabase, consulta reconheceu 8 lojas, 4 cidades e 2 marcas; sem pedidos comerciais importados ainda. Interface e integração produtiva pendentes.
