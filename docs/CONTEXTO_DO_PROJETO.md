@@ -280,3 +280,6 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 
 04/12/2026 — Identidade minimalista aprovada: logomarca completa na abertura e uma única ocorrência estática dentro da página. Diagramas, conexões, eventos e transições usam somente o símbolo oficial, sem repetir a palavra Maestro. Indicadores numéricos super slim, preferencialmente peso 200–300, algarismos tabulares, legibilidade preservada; faturamento da rede como destaque. Sem rolagem. Não substituir o vetor oficial por aproximações. Implementação visual pendente.
+
+
+04/12/2026: RPC maestro_commercial_coverage criada e validada no Supabase, acesso anon negado, 8 lojas, 388 pedidos observados, 0 importados, 5663 eventos, último 19:12:35 UTC. Cobertura histórica acumulada, não confundir com cobertura de período. Interface deve distinguir indisponível/parcial de zero; integração de leitura e interface ainda pendentes.
