@@ -443,3 +443,7 @@ Diretriz aprovada pela administração: Orders/Events em produção somente para
 
 ## 04/12/2026 — Núcleo comercial Orders
 Adicionado núcleo puro lib/maestro-commercial.cjs e testes node:test em tests/maestro-commercial.test.cjs. Projeção por lista permitida, valores em centavos, códigos e quantidades, redução de eventos duplicados e fora de ordem, separação de ativos/concluídos/cancelados. Sem conexão produtiva, persistência ou baixa de estoque. Contrato de payload e semântica de quantidades de adicionais ainda requerem validação com amostras reais sanitizadas; testes escritos, execução pendente. Não utilizar total do pedido como receita líquida. Próximo: persistência idempotente, ingestão autenticada e conciliação.
+
+
+## 04/12/2026 — Estoque negativo autorizado
+Administração autoriza saldo negativo no consumo por vendas Orders, sem exigir inventário inicial ou saldo suficiente. Inventário físico posterior corrige saldo por movimentação de ajuste auditável, sem apagar histórico. Esta decisão elimina saldo inicial correto como pré-requisito; não elimina validação de códigos, unidades, adicionais, idempotência e cancelamentos antes de ativar baixas. Não alterar bloqueios de OP ou outros fluxos sem análise específica. Não modificar pedidos iFood. Implementação produtiva ainda pendente.
