@@ -20,3 +20,6 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 
 04/12/2026 — Identidade minimalista aprovada: logomarca completa na abertura e uma única ocorrência estática dentro da página. Diagramas, conexões, eventos e transições usam somente o símbolo oficial, sem repetir a palavra Maestro. Indicadores numéricos super slim, preferencialmente peso 200–300, algarismos tabulares, legibilidade preservada; faturamento da rede como destaque. Sem rolagem. Não substituir o vetor oficial por aproximações. Implementação visual pendente.
+
+
+04/12/2026 — Refinamento para próxima publicação: símbolo na mesma cor da palavra maestro, traços ligeiramente mais espessos sem alterar geometria oficial; continuidade natural entre símbolo e linhas orgânicas de navegação. Logomarca completa com maior destaque na abertura; dentro do sistema, somente símbolo no canto superior esquerdo e uma única logomarca completa estática no canto inferior direito, sem sobreposição nem rolagem. Preservar favicon preto conforme decisão anterior. Validar vetor oficial e contraste antes da publicação.
