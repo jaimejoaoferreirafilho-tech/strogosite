@@ -447,3 +447,7 @@ Adicionado núcleo puro lib/maestro-commercial.cjs e testes node:test em tests/m
 
 ## 04/12/2026 — Estoque negativo autorizado
 Administração autoriza saldo negativo no consumo por vendas Orders, sem exigir inventário inicial ou saldo suficiente. Inventário físico posterior corrige saldo por movimentação de ajuste auditável, sem apagar histórico. Esta decisão elimina saldo inicial correto como pré-requisito; não elimina validação de códigos, unidades, adicionais, idempotência e cancelamentos antes de ativar baixas. Não alterar bloqueios de OP ou outros fluxos sem análise específica. Não modificar pedidos iFood. Implementação produtiva ainda pendente.
+
+
+## 04/12/2026 — Persistência comercial
+Supabase: migrations maestro_commercial_storage e maestro_commercial_atomic_save aplicadas; tabelas maestro_commercial_orders e maestro_commercial_lines com RLS e acesso exclusivo servidor. Teste transacional de gravação repetida aprovado e revertido. RPC maestro_save_commercial_order com gravação atômica. Adaptador lib/maestro-commercial-storage.cjs preparado para projeção e chamada RPC, ainda não conectado a webhook ou credenciais reais; teste do adaptador pendente. Nenhuma movimentação de estoque. Próximo: identificar credenciais Orders e integrar consumidor de eventos com recuperação de falhas.
