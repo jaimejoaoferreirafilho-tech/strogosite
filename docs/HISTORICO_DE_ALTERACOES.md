@@ -476,3 +476,7 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 
 04/12/2026: RPC maestro_admin_live_summary com autorização admin criada no Supabase; preview integra consulta via sessão existente, atualização 60s, rede e quatro cidades simultâneas, números finos e linhas orgânicas. Cobertura diária, validação de sessão real, layout sem rolagem, vetor oficial e deploy ainda pendentes. 230 pedidos em oito lojas confirmados antes da alteração.
+
+
+### 05/12/2026 — publicação visual isolada
+Abertura com marca ampliada, ponto cobre, símbolo verde grafite com espessamento discreto, favicon preto reforçado e assinatura completa no canto inferior direito do conteúdo. Mantida a base funcional de produção; sem migrações, alterações de estoque ou publicação dos módulos experimentais do checkpoint. Validação visual pelo usuário pendente; inventário físico somente após validação integral.
