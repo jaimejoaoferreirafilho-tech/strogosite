@@ -480,3 +480,6 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 ### 05/12/2026 — publicação visual isolada
 Abertura com marca ampliada, ponto cobre, símbolo verde grafite com espessamento discreto, favicon preto reforçado e assinatura completa no canto inferior direito do conteúdo. Mantida a base funcional de produção; sem migrações, alterações de estoque ou publicação dos módulos experimentais do checkpoint. Validação visual pelo usuário pendente; inventário físico somente após validação integral.
+
+## 15/12/2026 — Contagem de mignon e coxão mole in natura
+A pedido da administração, reativados em stock_products os dois cadastros originais desativados em 25/11. Verificados active=true, unidade KG e visibilidade em CWB, FLN e JAR. Mínimos, embalagens, contagens enviadas e cadastros de compra avulsa preservados.

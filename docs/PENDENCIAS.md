@@ -340,3 +340,6 @@ Tela principal sem rolagem horizontal ou vertical, sem cliques para revelar indi
 
 ### 05/12/2026 — publicação visual isolada
 Abertura com marca ampliada, ponto cobre, símbolo verde grafite com espessamento discreto, favicon preto reforçado e assinatura completa no canto inferior direito do conteúdo. Mantida a base funcional de produção; sem migrações, alterações de estoque ou publicação dos módulos experimentais do checkpoint. Validação visual pelo usuário pendente; inventário físico somente após validação integral.
+
+## 15/12/2026 — Contagem de mignon e coxão mole in natura
+Reativação concluída no banco para CWB, FLN e JAR. JOI tem regra explícita de ocultação para ambos os cortes. A tela carrega o catálogo ativo ao reabrir a lista.
